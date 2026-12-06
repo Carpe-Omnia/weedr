@@ -156,19 +156,6 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/escape-artists-menthol-relief-cream-tube-2oz"
   },
   {
-    "name": "High Grass Premium | Apple Fritter (H) Pre Roll | 1g",
-    "brand": "High Grass Premium",
-    "img": "https://images.dutchie.com/d270b1ae1f226c17c81a04a1f3de3258?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$7.00",
-    "was": "$14.00",
-    "deal": "50% off",
-    "thc": "31.2%",
-    "strain": "Hybrid",
-    "category": "Specials",
-    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fhigh-grass-premium-apple-fritter-h-pre-roll-1g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/high-grass-premium-apple-fritter-h-pre-roll-1g"
-  },
-  {
     "name": "Ivory | Lemon Berry (S-H) Live Resin Badder | 1g",
     "brand": "Ivory",
     "img": "https://images.dutchie.com/df47a7e49f0b355b136f95953ba644f7?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -648,5 +635,18 @@
     "category": "Specials",
     "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fwoodstock-blueberry-og-i-h-cured-resin-vape-cart-1g",
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/woodstock-blueberry-og-i-h-cured-resin-vape-cart-1g"
+  },
+  {
+    "name": "Woodstock | Diesel OG (S-H) Cured Resin Vape Cart | 1g",
+    "brand": "Woodstock",
+    "img": "https://images.dutchie.com/80d9d347d38b67e9d3a158dd0176fdf7?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$34.00",
+    "was": "$68.00",
+    "deal": "50% off",
+    "thc": "71.74%",
+    "strain": "Sativa-Hybrid",
+    "category": "Specials",
+    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fwoodstock-diesel-og-s-h-cured-resin-vape-cart-1g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/woodstock-diesel-og-s-h-cured-resin-vape-cart-1g"
   }
 ]
