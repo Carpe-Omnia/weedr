@@ -208,19 +208,6 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/ivory-lemon-berry-s-h-live-resin-badder-1g"
   },
   {
-    "name": "Ivory | Velvet Smoke (H) Live Resin Badder | 1g",
-    "brand": "Ivory",
-    "img": "https://images.dutchie.com/df47a7e49f0b355b136f95953ba644f7?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$32.00",
-    "was": "$64.00",
-    "deal": "50% off",
-    "thc": "71.41%",
-    "strain": "Hybrid",
-    "category": "Specials",
-    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fivory-velvet-smoke-h-live-resin-badder-1g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/ivory-velvet-smoke-h-live-resin-badder-1g"
-  },
-  {
     "name": "Lobo | Blue Dream (S-H) Hashish | 1g",
     "brand": "Lobo",
     "img": "https://images.dutchie.com/6913860686d5082cbd71249904d1474b?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -271,19 +258,6 @@
     "category": "Specials",
     "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fmyhi-og-kush-full-spectrum-2-1-thc-cbd-cbn-i-disposable-vape-2g",
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/myhi-og-kush-full-spectrum-2-1-thc-cbd-cbn-i-disposable-vape-2g"
-  },
-  {
-    "name": "Old Pal | Bubba Kush (I-H) Pre Rolls | 14 Pack (7g)",
-    "brand": "Old Pal",
-    "img": "https://images.dutchie.com/8e7c2d39dfb5777736d972a84a89e46d?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$31.20",
-    "was": "$52.00",
-    "deal": "40% off",
-    "thc": "24.68%",
-    "strain": "Indica-Hybrid",
-    "category": "Specials",
-    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fold-pal-bubba-kush-i-h-pre-rolls-14-pack-7g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/old-pal-bubba-kush-i-h-pre-rolls-14-pack-7g"
   },
   {
     "name": "Old Pal | Bubba Kush (I-H) Pre Rolls | 2 Pack (1g)",
@@ -648,5 +622,31 @@
     "category": "Specials",
     "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fshaka-hypothermia-1-i-flower-3-5g",
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/shaka-hypothermia-1-i-flower-3-5g"
+  },
+  {
+    "name": "Shaka | Trilla (H) Flower | 3.5g",
+    "brand": "Shaka",
+    "img": "https://images.dutchie.com/d164ae5110d87c33da239290be6d4d38?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$24.00",
+    "was": "$40.00",
+    "deal": "40% off",
+    "thc": "24.73%",
+    "strain": "Hybrid",
+    "category": "Specials",
+    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fshaka-trilla-h-flower-3-5g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/shaka-trilla-h-flower-3-5g"
+  },
+  {
+    "name": "Space Ranger | Pluto Colada X Starfire Chem (H) Plasma Pack | 3.5g",
+    "brand": "Space Ranger",
+    "img": "https://images.dutchie.com/a4adaf1ed9cf8b1b634ce17b0b4e87d1?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$22.50",
+    "was": "$45.00",
+    "deal": "50% off",
+    "thc": "19.96%",
+    "strain": "Hybrid",
+    "category": "Specials",
+    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fspace-ranger-pluto-colada-x-starfire-chem-h-plasma-pack-3-5g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/space-ranger-pluto-colada-x-starfire-chem-h-plasma-pack-3-5g"
   }
 ]
