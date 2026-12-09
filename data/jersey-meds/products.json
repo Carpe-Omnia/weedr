@@ -1,22 +1,10 @@
 [
   {
-    "name": "Garden Greens | VerZace | Mixed Nugs | 14g",
-    "brand": "Garden Greens",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_7565e1a6-e294-4a34-8518-912511ca1432.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$70.00",
-    "was": "$140.00",
-    "deal": "50% off",
-    "thc": "23.24%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/garden-greens/garden-greens-verzace-mixed-nugs-14g"
-  },
-  {
     "name": "Goodies by Niche | Fatso | Pre-Ground | 14g",
     "brand": "Goodies by Niche",
     "img": "https://dispense-images.imgix.net/6fb11151d1294649679c717e7c37cdae.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$65.00",
-    "was": "$130.00",
+    "price": "$50.00",
+    "was": "$100.00",
     "deal": "50% off",
     "thc": "30.65%",
     "strain": "Hybrid",
@@ -166,18 +154,6 @@
     "strain": "Hybrid",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/boho-burst/boho-burst-lemon-triple-infused-5pk-pre-roll-25g"
-  },
-  {
-    "name": "Feelz | Key Biscayne | Smalls | 7g",
-    "brand": "Feelz",
-    "img": "https://dispense-images.imgix.net/cfe5f6a8f1d10470_FEELZ_Storefront_No-Nugz-Render-View-4cdd107a-1c62-4dea-8252-f7d05030dbbe.png?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$37.50",
-    "was": "$75.00",
-    "deal": "50% off",
-    "thc": "27.96%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/feelz/feelz-key-biscayne-smalls-7g"
   },
   {
     "name": "The Lid | Red Bank Dank | Shake | 14g",
@@ -528,18 +504,6 @@
     "url": "https://jerseymeds.com/shop/find/find-pineapple-99-mixed-buds-28g"
   },
   {
-    "name": "Capitol Extracts | Jon Bond Gelato | Disposable Vape | 1g",
-    "brand": "Capitol Extracts",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_b7984469-430d-405b-980a-059d4e1706fa.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$25.00",
-    "was": "$50.00",
-    "deal": "50% off",
-    "thc": "77.55%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/capitol-extracts/capitol-extracts-jon-bond-gelato-disposable-vape-1g"
-  },
-  {
     "name": "Capitol Extracts | Hashbury Park | Disposable Vape | 1g",
     "brand": "Capitol Extracts",
     "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_6697d532-c7fd-4334-b727-511eacd9d3c3.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
@@ -666,7 +630,7 @@
     "price": "$70.00",
     "was": "$100.00",
     "deal": "30% off",
-    "thc": "81.53%",
+    "thc": "85.02%",
     "strain": "Sativa",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/dime/dime-guavalicious-disposable-2g"
