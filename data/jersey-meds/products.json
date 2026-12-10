@@ -1,17 +1,5 @@
 [
   {
-    "name": "Goodies by Niche | Fatso | Pre-Ground | 14g",
-    "brand": "Goodies by Niche",
-    "img": "https://dispense-images.imgix.net/6fb11151d1294649679c717e7c37cdae.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$50.00",
-    "was": "$100.00",
-    "deal": "50% off",
-    "thc": "30.65%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/goodies-by-niche/goodies-fatso-shake-14g"
-  },
-  {
     "name": "Grassroots | Tangie Dream | Diamond Infused Pre-Roll | 1g",
     "brand": "Grassroots",
     "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_5c220408-6d76-4a86-9c4e-6fcf24632e27.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
@@ -60,18 +48,6 @@
     "url": "https://jerseymeds.com/shop/buds/buds-donkey-kong-flower-35g"
   },
   {
-    "name": "Bud's | Caked Up Candy | Flower | 3.5g",
-    "brand": "Bud's",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_44fe75e1-68d8-497e-9800-2fadf8809ae2.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$25.00",
-    "was": "$50.00",
-    "deal": "50% off",
-    "thc": "28.89%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/buds/buds-caked-up-candy-flower-35g"
-  },
-  {
     "name": "Good Green | Kong | Mixed Buds | 3.5g",
     "brand": "Good Green",
     "img": "https://dispense-images.imgix.net/4f4ebfd33468644a3134ee5716821c5e.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
@@ -94,18 +70,6 @@
     "strain": "Indica",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/grassroots/grassroots-giggin-grapes-whole-flower-35g"
-  },
-  {
-    "name": "Essence | Purple Octane x Jealousy | Flower | 3.5g",
-    "brand": "Essence",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_0c0933bd-94aa-4f4d-b6ac-148b4a2e9217.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$15.00",
-    "was": "$30.00",
-    "deal": "50% off",
-    "thc": "22.60%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/essence/essence-purple-octane-x-jealousy-flower-35g"
   },
   {
     "name": "Grassroots | Grape Pie | Diamond Infused Pre-Roll | 1g",
@@ -430,18 +394,6 @@
     "strain": "Indica",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/camino/camino-wild-berry-chill-gummies-20-pk-100mg"
-  },
-  {
-    "name": "Camino Sours | Strawberry Sunset 'Chill' | Gummies | 10 pk | 100mg",
-    "brand": "Camino",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_6389417f-883f-44f7-b84b-e9645a4149e0.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$15.60",
-    "was": "$26.00",
-    "deal": "40% off",
-    "thc": "10.04%",
-    "strain": "Indica",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/camino/camino-sours-strawberry-sunset-chill-gummies-10-pk-100mg"
   },
   {
     "name": "Grön | Tangelo 2:1:1 | Pearls | 10 pk | 100mg",
