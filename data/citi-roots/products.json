@@ -33,17 +33,6 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/fernway-mochi-live-resin-traveler-vape-1g-aio"
   },
   {
-    "name": "Noble Valley | Wingsuit #3 | 7g",
-    "brand": "Noble Valley Harvest Company",
-    "img": "https://images.dutchie.com/9bced8fc8596c83bdc708864de6186c8?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=104&w=104",
-    "price": "$56.00",
-    "thc": "29.17%",
-    "strain": "Hybrid",
-    "category": "New Arrivals",
-    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fnoble-valley-wingsuit-3-7g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/noble-valley-wingsuit-3-7g"
-  },
-  {
     "name": "Noble Valley | JOMO #19 | 7g",
     "brand": "Noble Valley Harvest Company",
     "img": "https://images.dutchie.com/a98956ae7372c2bad5a3bbed68b229e7?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=104&w=104",
@@ -53,6 +42,17 @@
     "category": "New Arrivals",
     "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fnoble-valley-jomo-19-7g",
     "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/noble-valley-jomo-19-7g"
+  },
+  {
+    "name": "Noble Valley | Wingsuit #3 | 7g",
+    "brand": "Noble Valley Harvest Company",
+    "img": "https://images.dutchie.com/9bced8fc8596c83bdc708864de6186c8?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=104&w=104",
+    "price": "$56.00",
+    "thc": "29.17%",
+    "strain": "Hybrid",
+    "category": "New Arrivals",
+    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fnoble-valley-wingsuit-3-7g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/noble-valley-wingsuit-3-7g"
   },
   {
     "name": "Gillie's Galaxy | Joint Custody | 3.5g",
