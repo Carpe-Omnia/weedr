@@ -1,41 +1,5 @@
 [
   {
-    "name": "Grassroots | Tangie Dream | Diamond Infused Pre-Roll | 1g",
-    "brand": "Grassroots",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_5c220408-6d76-4a86-9c4e-6fcf24632e27.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$12.50",
-    "was": "$25.00",
-    "deal": "50% off",
-    "thc": "40.35%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/grassroots/grassroots-tangie-dream-diamond-infused-pre-roll-1g"
-  },
-  {
-    "name": "Grassroots | Lemon Cherry Gelato | Diamond Infused Pre-Roll | 1g",
-    "brand": "Grassroots",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_5c220408-6d76-4a86-9c4e-6fcf24632e27.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$12.50",
-    "was": "$25.00",
-    "deal": "50% off",
-    "thc": "39.50%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/grassroots/grassroots-lemon-cherry-gelato-diamond-infused-pre-roll-1g"
-  },
-  {
-    "name": "Bud's | Donkey Kong | Flower | 3.5g",
-    "brand": "Bud's",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_44fe75e1-68d8-497e-9800-2fadf8809ae2.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$25.00",
-    "was": "$50.00",
-    "deal": "50% off",
-    "thc": "23.64%",
-    "strain": "Indica Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/buds/buds-donkey-kong-flower-35g"
-  },
-  {
     "name": "Good Green | Kong | Mixed Buds | 3.5g",
     "brand": "Good Green",
     "img": "https://dispense-images.imgix.net/4f4ebfd33468644a3134ee5716821c5e.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
@@ -60,30 +24,6 @@
     "url": "https://jerseymeds.com/shop/grassroots/grassroots-giggin-grapes-whole-flower-35g"
   },
   {
-    "name": "Grassroots | Grape Pie | Diamond Infused Pre-Roll | 1g",
-    "brand": "Grassroots",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_5c220408-6d76-4a86-9c4e-6fcf24632e27.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$12.50",
-    "was": "$25.00",
-    "deal": "50% off",
-    "thc": "38.87%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/grassroots/grassroots-grape-pie-diamond-infused-pre-roll-1g"
-  },
-  {
-    "name": "Boho Burst | Lemon | Triple Infused 5pk Pre Roll | 2.5g",
-    "brand": "Boho Burst",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_bc96e871-7f87-4e1c-a4aa-91554242998d.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$25.00",
-    "was": "$50.00",
-    "deal": "50% off",
-    "thc": "36.02%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/boho-burst/boho-burst-lemon-triple-infused-5pk-pre-roll-25g"
-  },
-  {
     "name": "The Lid | Red Bank Dank | Shake | 14g",
     "brand": "The Lid",
     "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_4bb894a0-1c8f-414f-8a07-f88128d847d0.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
@@ -96,40 +36,16 @@
     "url": "https://jerseymeds.com/shop/the-lid/the-lid-red-bank-dank-shake-14g"
   },
   {
-    "name": "DIME | Watermelon OG | Disposable | 1g",
-    "brand": "DIME",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_07a929cd-3564-4627-8ab4-a9b1e233a20b.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$48.00",
-    "was": "$80.00",
-    "deal": "40% off",
-    "thc": "86.62%",
-    "strain": "Indica",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/dime/dime-watermelon-og-disposable-1g"
-  },
-  {
     "name": "Goodies by Niche | Flow | 5pk Pre-Rolls | 2.5g",
     "brand": "Goodies by Niche",
     "img": "https://dispense-images.imgix.net/dda6a795a497b2e179b0b14b5495d9f6.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
     "price": "$25.00",
     "was": "$50.00",
     "deal": "50% off",
-    "thc": "27.04%",
+    "thc": "28.47%",
     "strain": "Hybrid",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/goodies-by-niche/goodies-flow-5pk-pre-rolls-25g"
-  },
-  {
-    "name": "HashtagOG | Strawberry Lavender Rosin Gummy Bar | 100mg",
-    "brand": "HashtagOG",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_dc3932d0-2d51-45f0-8669-3321cf22560e.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$15.00",
-    "was": "$25.00",
-    "deal": "40% off",
-    "thc": "9.15%",
-    "strain": "Indica",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/hashtagog/hashtagog-strawberry-lavender-rosin-gummy-bar-100mg"
   },
   {
     "name": "Hight | Scotch & Soda | 5pk Pre Roll | 2.5g",
@@ -300,18 +216,6 @@
     "url": "https://jerseymeds.com/shop/green-lightning/green-lightning-blue-lobster-flower-35g"
   },
   {
-    "name": "Valhalla | Watermelon | Soft Lozenges | 10pk | 100mg",
-    "brand": "Valhalla",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_641ca9e8-2a6c-481a-8641-c2dbd418b724.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$12.00",
-    "was": "$24.00",
-    "deal": "50% off",
-    "thc": "9.85%",
-    "strain": "Indica",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/valhalla/valhalla-watermelon-soft-lozenges-10pk-100mg"
-  },
-  {
     "name": "Smoke Yeti | White Inferno | Flower | 3.5g",
     "brand": "Smoke Yeti",
     "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_d2ecfffe-e7cb-44f3-aa68-ddc13f26d8e2.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
@@ -322,18 +226,6 @@
     "strain": "Hybrid",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/smoke-yeti/smoke-yeti-white-inferno-flower-35g"
-  },
-  {
-    "name": "Holiday | Golden Hour | Disposable | 2g",
-    "brand": "Holiday",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_15cd61c6-fe54-4e9f-b2d2-a554a87a4d0f.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$42.50",
-    "was": "$85.00",
-    "deal": "50% off",
-    "thc": "91.67%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/holiday/holiday-golden-hour-disposable-2g"
   },
   {
     "name": "Camino Sours | Tropical Burst 'Energy' 2:1 THC:THC-V | Gummies | 10 pk | 100mg",
@@ -418,18 +310,6 @@
     "strain": "Indica",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/find/find-pineapple-99-mixed-buds-28g"
-  },
-  {
-    "name": "Capitol Extracts | Hashbury Park | Disposable Vape | 1g",
-    "brand": "Capitol Extracts",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_6697d532-c7fd-4334-b727-511eacd9d3c3.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$25.00",
-    "was": "$50.00",
-    "deal": "50% off",
-    "thc": "78.03%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/capitol-extracts/capitol-extracts-hashberry-park-disposable-vape-1g"
   },
   {
     "name": "Capitol Extracts | Lemon in the USA | Disposable Vape | 1g",
