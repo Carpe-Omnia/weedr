@@ -1,15 +1,15 @@
 [
   {
-    "name": "Good Green | Kong | Mixed Buds | 3.5g",
-    "brand": "Good Green",
-    "img": "https://dispense-images.imgix.net/4f4ebfd33468644a3134ee5716821c5e.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$20.00",
-    "was": "$40.00",
+    "name": "Green Lightning | Blue Lobster | Flower | 3.5g",
+    "brand": "Green Lightning",
+    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_89b7291c-1d35-4ec5-b2ba-3af19a24035b.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$25.00",
+    "was": "$50.00",
     "deal": "50% off",
-    "thc": "25.72%",
-    "strain": "Indica",
+    "thc": "23.21%",
+    "strain": "Hybrid",
     "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/good-green/good-green-kong-mixed-buds-35g"
+    "url": "https://jerseymeds.com/shop/green-lightning/green-lightning-blue-lobster-flower-35g"
   },
   {
     "name": "Grassroots | Giggin Grapes | Whole Flower | 3.5g",
@@ -24,16 +24,76 @@
     "url": "https://jerseymeds.com/shop/grassroots/grassroots-giggin-grapes-whole-flower-35g"
   },
   {
+    "name": "Kynd | Tiramisu | Whole Flower | 3.5g",
+    "brand": "Kynd",
+    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_24178191-da0b-43f6-9d77-fd54da986bef.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$25.00",
+    "was": "$50.00",
+    "deal": "50% off",
+    "thc": "24.99%",
+    "strain": "Sativa",
+    "category": "Best Deals",
+    "url": "https://jerseymeds.com/shop/kynd/kynd-tiramisu-whole-flower-35g"
+  },
+  {
     "name": "The Lid | Red Bank Dank | Shake | 14g",
     "brand": "The Lid",
     "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_4bb894a0-1c8f-414f-8a07-f88128d847d0.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$57.00",
+    "price": "$47.50",
     "was": "$95.00",
-    "deal": "40% off",
+    "deal": "50% off",
     "thc": "26.31%",
     "strain": "Indica",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/the-lid/the-lid-red-bank-dank-shake-14g"
+  },
+  {
+    "name": "Smoke Yeti | White Inferno | Flower | 3.5g",
+    "brand": "Smoke Yeti",
+    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_d2ecfffe-e7cb-44f3-aa68-ddc13f26d8e2.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$22.50",
+    "was": "$45.00",
+    "deal": "50% off",
+    "thc": "24.16%",
+    "strain": "Hybrid",
+    "category": "Best Deals",
+    "url": "https://jerseymeds.com/shop/smoke-yeti/smoke-yeti-white-inferno-flower-35g"
+  },
+  {
+    "name": "Grön | Raspberry Lemonade | Pearls | 10 pk | 100mg",
+    "brand": "Grön",
+    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_ed23c27c-5b3d-45eb-8a9f-465dc39faf9b.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$16.00",
+    "was": "$32.00",
+    "deal": "50% off",
+    "thc": "0.31%",
+    "strain": "Sativa",
+    "category": "Best Deals",
+    "url": "https://jerseymeds.com/shop/grn/gron-raspberry-lemonade-pearls-10-pk-100mg"
+  },
+  {
+    "name": "Holiday | Happy Camper | Disposable | 2g",
+    "brand": "Holiday",
+    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_f8338a17-2762-4422-912d-cd0bffff28c9.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$42.50",
+    "was": "$85.00",
+    "deal": "50% off",
+    "thc": "90.02%",
+    "strain": "Hybrid",
+    "category": "Best Deals",
+    "url": "https://jerseymeds.com/shop/holiday/holiday-happy-camper-disposable-2g"
+  },
+  {
+    "name": "Select | Briq Live Resin | Rainbow Zelato | Disposable | 1g",
+    "brand": "Select",
+    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_0f12c644-edac-4361-8640-b359e3cc93d5.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$35.00",
+    "was": "$70.00",
+    "deal": "50% off",
+    "thc": "83.35%",
+    "strain": "Indica",
+    "category": "Best Deals",
+    "url": "https://jerseymeds.com/shop/select/select-briq-live-resin-rainbow-zelato-disposable-1g"
   },
   {
     "name": "Goodies by Niche | Flow | 5pk Pre-Rolls | 2.5g",
@@ -46,18 +106,6 @@
     "strain": "Hybrid",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/goodies-by-niche/goodies-flow-5pk-pre-rolls-25g"
-  },
-  {
-    "name": "Hight | Scotch & Soda | 5pk Pre Roll | 2.5g",
-    "brand": "Hight",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_3fe71b62-088d-4639-a90f-4b794dab75c8.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$20.00",
-    "was": "$40.00",
-    "deal": "50% off",
-    "thc": "32.98%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/hight/hight-scotch-and-soda-5pk-pre-roll-25g"
   },
   {
     "name": "J's Joint | Biscotti | Infused Pre-Roll | 1g",
@@ -94,54 +142,6 @@
     "strain": "Hybrid",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/niche/niche-oishii-iii-smalls-5g"
-  },
-  {
-    "name": "NICHE | Oishii III | Whole Buds | 1g",
-    "brand": "NICHE",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_49c2fd41-a72a-4c17-8682-0ae826734ab5.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$10.00",
-    "was": "$20.00",
-    "deal": "50% off",
-    "thc": "26.39%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/niche/niche-oishii-iii-whole-buds-1g"
-  },
-  {
-    "name": "Kynd | Tiramisu | Whole Flower | 3.5g",
-    "brand": "Kynd",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_24178191-da0b-43f6-9d77-fd54da986bef.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$25.00",
-    "was": "$50.00",
-    "deal": "50% off",
-    "thc": "24.99%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/kynd/kynd-tiramisu-whole-flower-35g"
-  },
-  {
-    "name": "Grön | Raspberry Lemonade | Pearls | 10 pk | 100mg",
-    "brand": "Grön",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_ed23c27c-5b3d-45eb-8a9f-465dc39faf9b.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$16.00",
-    "was": "$32.00",
-    "deal": "50% off",
-    "thc": "0.31%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/grn/gron-raspberry-lemonade-pearls-10-pk-100mg"
-  },
-  {
-    "name": "Holiday | Happy Camper | Disposable | 2g",
-    "brand": "Holiday",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_f8338a17-2762-4422-912d-cd0bffff28c9.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$42.50",
-    "was": "$85.00",
-    "deal": "50% off",
-    "thc": "90.02%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/holiday/holiday-happy-camper-disposable-2g"
   },
   {
     "name": "Shnicks Shnacks | Northern Lights | Disposable | 2g",
@@ -204,64 +204,16 @@
     "url": "https://jerseymeds.com/shop/essence/essence-lemon-pastries-flower-35g"
   },
   {
-    "name": "Green Lightning | Blue Lobster | Flower | 3.5g",
-    "brand": "Green Lightning",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_89b7291c-1d35-4ec5-b2ba-3af19a24035b.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$25.00",
-    "was": "$50.00",
+    "name": "Valhalla | Watermelon | Soft Lozenges | 10pk | 100mg",
+    "brand": "Valhalla",
+    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_641ca9e8-2a6c-481a-8641-c2dbd418b724.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$12.00",
+    "was": "$24.00",
     "deal": "50% off",
-    "thc": "23.21%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/green-lightning/green-lightning-blue-lobster-flower-35g"
-  },
-  {
-    "name": "Smoke Yeti | White Inferno | Flower | 3.5g",
-    "brand": "Smoke Yeti",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_d2ecfffe-e7cb-44f3-aa68-ddc13f26d8e2.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$22.50",
-    "was": "$45.00",
-    "deal": "50% off",
-    "thc": "24.16%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/smoke-yeti/smoke-yeti-white-inferno-flower-35g"
-  },
-  {
-    "name": "Camino Sours | Tropical Burst 'Energy' 2:1 THC:THC-V | Gummies | 10 pk | 100mg",
-    "brand": "Camino",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_c2892be4-5f21-4ac9-8f52-67f30851605a.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$15.60",
-    "was": "$26.00",
-    "deal": "40% off",
-    "thc": "10.11%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/camino/camino-sours-tropical-burst-energy-2-1-thc-thc-v-gummies-10-pk-100mg"
-  },
-  {
-    "name": "Camino | Wild Berry 'Chill' | Gummies | 20 pk | 100mg",
-    "brand": "Camino",
-    "img": "https://dispense-images.imgix.net/1cbb8f32d090647a4fa5186381ade9b4_ff87e943-fe4a-439c-be1a-2fd0ef3d4724--0c1feda9-f7fd-4197-a672-3dbdcabcf0d4.jpeg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$15.60",
-    "was": "$26.00",
-    "deal": "40% off",
-    "thc": "9.11%",
+    "thc": "9.85%",
     "strain": "Indica",
     "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/camino/camino-wild-berry-chill-gummies-20-pk-100mg"
-  },
-  {
-    "name": "Grön | Tangelo 2:1:1 | Pearls | 10 pk | 100mg",
-    "brand": "Grön",
-    "img": "https://dispense-images.imgix.net/667ad38575f6ddfcc4b39ce4de90b876.jpeg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$19.20",
-    "was": "$32.00",
-    "deal": "40% off",
-    "thc": "0.30%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/grn/gron-tangelo-2-1-1-pearls-10-pk-100mg"
+    "url": "https://jerseymeds.com/shop/valhalla/valhalla-watermelon-soft-lozenges-10pk-100mg"
   },
   {
     "name": "FIND | Agent Z | Mixed Buds | 28g",
@@ -334,18 +286,6 @@
     "strain": "Hybrid",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/hillview/hillview-cereal-milk-flower-35g"
-  },
-  {
-    "name": "Black Bag | Sasquatch Breath | Flower | 3.5g",
-    "brand": "Black Bag",
-    "img": "https://dispense-images.imgix.net/e9cee3ec0b0cd370185a40342a3946c1_product_images_9347675a-2a33-466c-8b70-84470bac91c1_714cf382-e80b-4fb7-a309-8caa36590b4a_original.png?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$15.00",
-    "was": "$30.00",
-    "deal": "50% off",
-    "thc": "18.67%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/black-bag/black-bag-sasquatch-breath-flower-35g"
   },
   {
     "name": "Kynd | Lollipopz | Whole Flower | 3.5g",
@@ -444,15 +384,27 @@
     "url": "https://jerseymeds.com/shop/shnicks-shnacks/shnicks-shnacks-sour-diesel-disposable-2g"
   },
   {
-    "name": "Select | Briq Live Resin | Rainbow Zelato | Disposable | 1g",
-    "brand": "Select",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_0f12c644-edac-4361-8640-b359e3cc93d5.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$35.00",
-    "was": "$70.00",
+    "name": "Green Lightning | Yellow Subaru | 5pk Pre Roll | 2.5g",
+    "brand": "Green Lightning",
+    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_5fdf48c0-c07d-4d59-8929-7eb347a04ca3.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$17.50",
+    "was": "$35.00",
     "deal": "50% off",
-    "thc": "83.35%",
-    "strain": "Indica",
+    "thc": "15.51%",
+    "strain": "Sativa",
     "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/select/select-briq-live-resin-rainbow-zelato-disposable-1g"
+    "url": "https://jerseymeds.com/shop/green-lightning/green-lightning-yellow-subaru-5pk-pre-roll-25g"
+  },
+  {
+    "name": "Green Lightning | Yellow Subaru | Pre Roll | 1g",
+    "brand": "Green Lightning",
+    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_14c90edf-81ca-4304-843d-93f1dab2b7bd.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$7.50",
+    "was": "$15.00",
+    "deal": "50% off",
+    "thc": "15.51%",
+    "strain": "Sativa",
+    "category": "Best Deals",
+    "url": "https://jerseymeds.com/shop/green-lightning/green-lightning-yellow-subaru-pre-roll-1g"
   }
 ]
