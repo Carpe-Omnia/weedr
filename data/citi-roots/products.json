@@ -1,25 +1,25 @@
 [
   {
-    "name": "Wana | 1:1:1 Fast Asleep Grape | THC:CBN:CBG | 20pk",
+    "name": "Wana | Fast Asleep Grape | 20pk | 100mg 1:1:1 THC:CBN:CBG | 20pk",
     "brand": "Wana",
     "img": "https://images.dutchie.com/0ee1977a8703626fe169b023ec42ab2c?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=104&w=104",
     "price": "$16.80",
     "thc": "0.11%",
     "strain": "Indica",
     "category": "New Arrivals",
-    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fwana-1-1-1-fast-asleep-grape-thc-cbn-cbg-20pk",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/wana-1-1-1-fast-asleep-grape-thc-cbn-cbg-20pk"
+    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fwana-fast-asleep-grape-20pk-100mg-1-1-1-thc-cbn-cbg-20pk",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/wana-fast-asleep-grape-20pk-100mg-1-1-1-thc-cbn-cbg-20pk"
   },
   {
-    "name": "Onyx | Jelly Donutz | Live Resin HTE VC 1g",
+    "name": "Onyx | Jelly Donutz | Live Resin HTE | 1g VC",
     "brand": "ONYX",
     "img": "https://images.dutchie.com/9003662f34f1b18702808473fcaa73b0?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=104&w=104",
     "price": "$52.50",
     "thc": "83.86%",
     "strain": "Indica-Hybrid",
     "category": "New Arrivals",
-    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fonyx-jelly-donutz-live-resin-hte-vc-1g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/onyx-jelly-donutz-live-resin-hte-vc-1g"
+    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fonyx-jelly-donutz-live-resin-hte-1g-vc",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/onyx-jelly-donutz-live-resin-hte-1g-vc"
   },
   {
     "name": "Fernway | Mochi | Live Resin | Traveler Vape | 1g AIO",
@@ -33,17 +33,6 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/fernway-mochi-live-resin-traveler-vape-1g-aio"
   },
   {
-    "name": "Noble Valley | Wingsuit #3 | 7g",
-    "brand": "Noble Valley Harvest Company",
-    "img": "https://images.dutchie.com/9bced8fc8596c83bdc708864de6186c8?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=104&w=104",
-    "price": "$56.00",
-    "thc": "29.17%",
-    "strain": "Hybrid",
-    "category": "New Arrivals",
-    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fnoble-valley-wingsuit-3-7g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/noble-valley-wingsuit-3-7g"
-  },
-  {
     "name": "Noble Valley | JOMO #19 | 7g",
     "brand": "Noble Valley Harvest Company",
     "img": "https://images.dutchie.com/a98956ae7372c2bad5a3bbed68b229e7?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=104&w=104",
@@ -53,6 +42,17 @@
     "category": "New Arrivals",
     "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fnoble-valley-jomo-19-7g",
     "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/noble-valley-jomo-19-7g"
+  },
+  {
+    "name": "Noble Valley | Wingsuit #3 | 7g",
+    "brand": "Noble Valley Harvest Company",
+    "img": "https://images.dutchie.com/9bced8fc8596c83bdc708864de6186c8?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=104&w=104",
+    "price": "$56.00",
+    "thc": "29.17%",
+    "strain": "Hybrid",
+    "category": "New Arrivals",
+    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fnoble-valley-wingsuit-3-7g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/noble-valley-wingsuit-3-7g"
   },
   {
     "name": "Gillie's Galaxy | Joint Custody | 3.5g",

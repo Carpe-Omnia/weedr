@@ -624,19 +624,6 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/201-live-yellow-mermaid-s-h-disposable-live-resin-vape-1g"
   },
   {
-    "name": "Belushi Farms | Mule Fuel (I-H) Cold Cured Live Rosin | 1g",
-    "brand": "Belushi's Farm",
-    "img": "https://images.dutchie.com/089a5361bd35734e4a4fcbb13cd0a870?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$45.50",
-    "was": "$65.00",
-    "deal": "30% off",
-    "thc": "75.14%",
-    "strain": "Indica-Hybrid",
-    "category": "Specials",
-    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fbelushi-farms-mule-fuel-i-h-cold-cured-live-rosin-1g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/belushi-farms-mule-fuel-i-h-cold-cured-live-rosin-1g"
-  },
-  {
     "name": "Bespoke | Apple Fritters (H) Vape Cart | 1g",
     "brand": "Bespoke",
     "img": "https://images.dutchie.com/856f3331a0d82c8267971aa874d205ac?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -648,5 +635,18 @@
     "category": "Specials",
     "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fbespoke-apple-fritters-h-vape-cart-1g",
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/bespoke-apple-fritters-h-vape-cart-1g"
+  },
+  {
+    "name": "Bespoke | Biscotti (I-H) Vape Cart | 1g",
+    "brand": "Bespoke",
+    "img": "https://images.dutchie.com/856f3331a0d82c8267971aa874d205ac?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$28.00",
+    "was": "$40.00",
+    "deal": "30% off",
+    "thc": "86.3%",
+    "strain": "Indica-Hybrid",
+    "category": "Specials",
+    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fbespoke-biscotti-i-h-vape-cart-1g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/bespoke-biscotti-i-h-vape-cart-1g"
   }
 ]
