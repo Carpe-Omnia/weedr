@@ -33,17 +33,6 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/fernway-mochi-live-resin-traveler-vape-1g-aio"
   },
   {
-    "name": "Noble Valley | JOMO #19 | 7g",
-    "brand": "Noble Valley Harvest Company",
-    "img": "https://images.dutchie.com/a98956ae7372c2bad5a3bbed68b229e7?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=104&w=104",
-    "price": "$56.00",
-    "thc": "27.45%",
-    "strain": "Hybrid",
-    "category": "New Arrivals",
-    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fnoble-valley-jomo-19-7g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/noble-valley-jomo-19-7g"
-  },
-  {
     "name": "Noble Valley | Wingsuit #3 | 7g",
     "brand": "Noble Valley Harvest Company",
     "img": "https://images.dutchie.com/9bced8fc8596c83bdc708864de6186c8?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=104&w=104",
@@ -55,26 +44,15 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/noble-valley-wingsuit-3-7g"
   },
   {
-    "name": "Gillie's Galaxy | Joint Custody | 3.5g",
-    "brand": "Harvest Moon Farms",
-    "img": "https://images.dutchie.com/dd2f6b237bc3ea3069db9666d1f35362?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$38.50",
-    "thc": "27.24%",
+    "name": "Noble Valley | JOMO #19 | 7g",
+    "brand": "Noble Valley Harvest Company",
+    "img": "https://images.dutchie.com/a98956ae7372c2bad5a3bbed68b229e7?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=104&w=104",
+    "price": "$56.00",
+    "thc": "27.45%",
     "strain": "Hybrid",
-    "category": "Staff Picks",
-    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fgillie-s-galaxy-joint-custody-3-5g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/gillie-s-galaxy-joint-custody-3-5g"
-  },
-  {
-    "name": "Goodies | Social | 5pk | 2.5g",
-    "brand": "Goodies",
-    "img": "https://images.dutchie.com/253ad444a10f6072bc1b61b0433af865?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$22.40",
-    "thc": "28.04%",
-    "strain": "Sativa-Hybrid",
-    "category": "Staff Picks",
-    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fgoodies-social-5pk-2-5g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/goodies-social-5pk-2-5g"
+    "category": "New Arrivals",
+    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fnoble-valley-jomo-19-7g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/noble-valley-jomo-19-7g"
   },
   {
     "name": "Lost Farm | Strawberry Lemonade x Hazy Cookies [10pk] (100mg)",
@@ -86,6 +64,17 @@
     "category": "Staff Picks",
     "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Flost-farm-strawberry-lemonade-x-hazy-cookies-10pk-100mg",
     "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/lost-farm-strawberry-lemonade-x-hazy-cookies-10pk-100mg"
+  },
+  {
+    "name": "Goodies | Social | 5pk | 2.5g",
+    "brand": "Goodies",
+    "img": "https://images.dutchie.com/253ad444a10f6072bc1b61b0433af865?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$22.40",
+    "thc": "28.04%",
+    "strain": "Sativa-Hybrid",
+    "category": "Staff Picks",
+    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fgoodies-social-5pk-2-5g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/goodies-social-5pk-2-5g"
   },
   {
     "name": "Lost Farm | Live Resin Gummies | Juicy Peach  x GSC Sherbet | 10pk",
@@ -119,6 +108,17 @@
     "category": "Staff Picks",
     "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fhigh-roller-club-espresso-martini-5mg",
     "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/high-roller-club-espresso-martini-5mg"
+  },
+  {
+    "name": "Gillie's Galaxy | Joint Custody | 3.5g",
+    "brand": "Harvest Moon Farms",
+    "img": "https://images.dutchie.com/dd2f6b237bc3ea3069db9666d1f35362?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$38.50",
+    "thc": "27.24%",
+    "strain": "Hybrid",
+    "category": "Staff Picks",
+    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fgillie-s-galaxy-joint-custody-3-5g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/gillie-s-galaxy-joint-custody-3-5g"
   },
   {
     "name": "Harvest Moon Farms | Purple Elephant",
