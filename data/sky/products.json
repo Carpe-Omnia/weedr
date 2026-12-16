@@ -169,6 +169,19 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/ogeez-tropical-sunny-sativa-s-sugar-free-gummies-10-pack-100mg"
   },
   {
+    "name": "Rove | Acapulco Gold (S) Rosin, Diamonds, Hash Infused Pre Roll | 1g",
+    "brand": "Rove",
+    "img": "https://images.dutchie.com/767129fa0d6c914dabe67f397a562fb7?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$21.00",
+    "was": "$30.00",
+    "deal": "30% off",
+    "thc": "42.25%",
+    "strain": "Sativa",
+    "category": "Specials",
+    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Frove-acapulco-gold-s-rosin-diamonds-hash-infused-pre-roll-1g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/rove-acapulco-gold-s-rosin-diamonds-hash-infused-pre-roll-1g"
+  },
+  {
     "name": "Rove | Dream (H) Vape Cartridge | 1g",
     "brand": "Rove",
     "img": "https://images.dutchie.com/6723dada84523431a475e4cfe06722cb?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -635,18 +648,5 @@
     "category": "Specials",
     "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fbelushi-farms-mule-fuel-i-h-cold-cured-live-rosin-1g",
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/belushi-farms-mule-fuel-i-h-cold-cured-live-rosin-1g"
-  },
-  {
-    "name": "Bespoke | Apple Fritters (H) Vape Cart | 1g",
-    "brand": "Bespoke",
-    "img": "https://images.dutchie.com/856f3331a0d82c8267971aa874d205ac?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$28.00",
-    "was": "$40.00",
-    "deal": "30% off",
-    "thc": "88.01%",
-    "strain": "Hybrid",
-    "category": "Specials",
-    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fbespoke-apple-fritters-h-vape-cart-1g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/bespoke-apple-fritters-h-vape-cart-1g"
   }
 ]
