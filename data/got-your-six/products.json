@@ -33,6 +33,17 @@
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/good-tide-grapefruit-10mg-x-10pk-1-1-1-thc-cbd-cbc-100mg"
   },
   {
+    "name": "Good Tide | Kiwi Strawberry | 10mg x 10pk | 1:1:1 THC:CBD:CBG | 100mg",
+    "brand": "Good Tide",
+    "img": "https://images.dutchie.com/f89fcb7dc16e0d93ad73bae6b358a912?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$30.00",
+    "thc": "10.2%",
+    "strain": "Hybrid",
+    "category": "Staff Picks",
+    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/good-tide-kiwi-strawberry-10mg-x-10pk-1-1-1-thc-cbd-cbg-100mg",
+    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/good-tide-kiwi-strawberry-10mg-x-10pk-1-1-1-thc-cbd-cbg-100mg"
+  },
+  {
     "name": "VIBES | King Size Hemp Cones | 800pk",
     "brand": "Vibes",
     "img": "https://images.dutchie.com/685357950a3f7a7e6ea3e94bfc2bbd0e?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -119,6 +130,17 @@
     "category": "Specials",
     "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/good-tide-grapefruit-10mg-x-10pk-1-1-1-thc-cbd-cbc-100mg",
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/good-tide-grapefruit-10mg-x-10pk-1-1-1-thc-cbd-cbc-100mg"
+  },
+  {
+    "name": "Good Tide | Kiwi Strawberry | 10mg x 10pk | 1:1:1 THC:CBD:CBG | 100mg",
+    "brand": "Good Tide",
+    "img": "https://images.dutchie.com/f89fcb7dc16e0d93ad73bae6b358a912?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$30.00",
+    "thc": "10.2%",
+    "strain": "Hybrid",
+    "category": "Specials",
+    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/good-tide-kiwi-strawberry-10mg-x-10pk-1-1-1-thc-cbd-cbg-100mg",
+    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/good-tide-kiwi-strawberry-10mg-x-10pk-1-1-1-thc-cbd-cbg-100mg"
   },
   {
     "name": "VIBES | King Size Hemp Cones | 800pk",
@@ -328,17 +350,6 @@
     "category": "Specials",
     "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pomegranate-1-1-cbd-hybrid-enhanced-gummies-20544",
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pomegranate-1-1-cbd-hybrid-enhanced-gummies-20544"
-  },
-  {
-    "name": "Cannadots | Orange | 5mg x 20pk | Sublinguals",
-    "brand": "CannaDots",
-    "img": "https://images.dutchie.com/3f93f6a686016598d99931f692991bbf?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$27.00",
-    "thc": "6.44%",
-    "strain": "Hybrid",
-    "category": "Specials",
-    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/cannadots-orange-5mg-x-20pk-sublinguals",
-    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/cannadots-orange-5mg-x-20pk-sublinguals"
   },
   {
     "name": "Rythm | Maui Wowie | Liquid Diamonds | 1g | Disposable",

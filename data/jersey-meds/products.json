@@ -1,5 +1,17 @@
 [
   {
+    "name": "Avexia Klik | B52 Bomber | RSO | 1g",
+    "brand": "Avexia",
+    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_ae1f4a7e-79b3-461c-86ce-bf2a333a8974.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$20.00",
+    "was": "$40.00",
+    "deal": "50% off",
+    "thc": "74.67%",
+    "strain": "Sativa",
+    "category": "Best Deals",
+    "url": "https://jerseymeds.com/shop/avexia/avexia-klik-b52-bomber-rso-1g"
+  },
+  {
     "name": "Green Lightning | Blue Lobster | Flower | 3.5g",
     "brand": "Green Lightning",
     "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_89b7291c-1d35-4ec5-b2ba-3af19a24035b.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
@@ -576,18 +588,6 @@
     "url": "https://jerseymeds.com/shop/hillview/hillview-ice-cream-5pk-pre-roll-25g"
   },
   {
-    "name": "Avexia Klik | B52 Bomber | RSO | 1g",
-    "brand": "Avexia",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_ae1f4a7e-79b3-461c-86ce-bf2a333a8974.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$28.00",
-    "was": "$40.00",
-    "deal": "30% off",
-    "thc": "74.67%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/avexia/avexia-klik-b52-bomber-rso-1g"
-  },
-  {
     "name": "Hashables | Lemon Burst | Hash Rosin Edibles | 20 pk | 100mg",
     "brand": "Hashables",
     "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_30750f04-0d00-4b4c-8beb-477d82f41e89.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
@@ -639,9 +639,9 @@
     "name": "Craft Kings | Sativa Blend | Pre Roll | 1g",
     "brand": "Craft Kings",
     "img": "https://dispense-images.imgix.net/04eba4aa8271c5f468d01fe3a308c81e.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$14.40",
+    "price": "$9.00",
     "was": "$18.00",
-    "deal": "20% off",
+    "deal": "50% off",
     "thc": "20.59%",
     "strain": "Sativa",
     "category": "Best Deals",
@@ -651,9 +651,9 @@
     "name": "Craft Kings | Indica Blend | Pre Roll | 1g",
     "brand": "Craft Kings",
     "img": "https://dispense-images.imgix.net/a91c22e3ed268030c4752fbda1f3ddac.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$14.40",
+    "price": "$9.00",
     "was": "$18.00",
-    "deal": "20% off",
+    "deal": "50% off",
     "thc": "20.52%",
     "strain": "Indica",
     "category": "Best Deals",
