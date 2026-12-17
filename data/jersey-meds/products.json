@@ -12,30 +12,6 @@
     "url": "https://jerseymeds.com/shop/avexia/avexia-klik-b52-bomber-rso-1g"
   },
   {
-    "name": "Green Lightning | Blue Lobster | Flower | 3.5g",
-    "brand": "Green Lightning",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_89b7291c-1d35-4ec5-b2ba-3af19a24035b.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$25.00",
-    "was": "$50.00",
-    "deal": "50% off",
-    "thc": "23.21%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/green-lightning/green-lightning-blue-lobster-flower-35g"
-  },
-  {
-    "name": "Smoke Yeti | Gelonade | Flower | 3.5g",
-    "brand": "Smoke Yeti",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_d2ecfffe-e7cb-44f3-aa68-ddc13f26d8e2.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$22.50",
-    "was": "$45.00",
-    "deal": "50% off",
-    "thc": "23.35%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/smoke-yeti/smoke-yeti-gelonade-flower-35g"
-  },
-  {
     "name": "Smoke Yeti | White Inferno | Flower | 3.5g",
     "brand": "Smoke Yeti",
     "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_d2ecfffe-e7cb-44f3-aa68-ddc13f26d8e2.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
@@ -46,18 +22,6 @@
     "strain": "Hybrid",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/smoke-yeti/smoke-yeti-white-inferno-flower-35g"
-  },
-  {
-    "name": "Grön | Raspberry Lemonade | Pearls | 10 pk | 100mg",
-    "brand": "Grön",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_ed23c27c-5b3d-45eb-8a9f-465dc39faf9b.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$16.00",
-    "was": "$32.00",
-    "deal": "50% off",
-    "thc": "0.31%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/grn/gron-raspberry-lemonade-pearls-10-pk-100mg"
   },
   {
     "name": "Select | Briq Live Resin | Rainbow Zelato | Disposable | 1g",
@@ -94,18 +58,6 @@
     "strain": "Hybrid",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/goodies-by-niche/goodies-flow-5pk-pre-rolls-25g"
-  },
-  {
-    "name": "OGeez | Natural's Sweet Lemon Vegan | Live Rosin | 10pk Edibles | 100mg",
-    "brand": "OGeez",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_9e55a2f2-62fe-4b4e-804f-43e8a6eb0a82.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$16.00",
-    "was": "$32.00",
-    "deal": "50% off",
-    "thc": "9.71%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/ogeez/ogeez-naturals-sweet-lemon-vegan-live-rosin-10pk-edibles-100mg"
   },
   {
     "name": "Essence | Lemon Pastries | Flower | 3.5g",
@@ -154,18 +106,6 @@
     "strain": "Indica",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/find/find-pineapple-99-mixed-buds-28g"
-  },
-  {
-    "name": "Capitol Extracts | Lemon in the USA | Disposable Vape | 1g",
-    "brand": "Capitol Extracts",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_1676a9ca-4af6-45af-8581-54f0b2ea30db.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$25.00",
-    "was": "$50.00",
-    "deal": "50% off",
-    "thc": "77.81%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/capitol-extracts/capitol-extracts-lemon-in-the-usa-disposable-vape-1g"
   },
   {
     "name": "Hillview | Cereal Milk | Flower | 3.5g",
@@ -271,7 +211,7 @@
     "was": "$95.00",
     "deal": "50% off",
     "thc": "87.35%",
-    "strain": "Indica",
+    "strain": "Hybrid",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/shnicks-shnacks/shnicks-shnacks-wedding-cake-disposable-2g"
   },

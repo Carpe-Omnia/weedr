@@ -78,19 +78,6 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/bespoke-magic-marker-h-reserve-flower-3-5g"
   },
   {
-    "name": "Bespoke | NYC Diesel (S-H) Vape Cart | 1g",
-    "brand": "Bespoke",
-    "img": "https://images.dutchie.com/856f3331a0d82c8267971aa874d205ac?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$24.00",
-    "was": "$40.00",
-    "deal": "40% off",
-    "thc": "85.9%",
-    "strain": "Sativa-Hybrid",
-    "category": "Specials",
-    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fbespoke-nyc-diesel-s-h-vape-cart-1g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/bespoke-nyc-diesel-s-h-vape-cart-1g"
-  },
-  {
     "name": "Biss | Vice City (H) Infused Pre Roll | 1g",
     "brand": "Biss",
     "img": "https://images.dutchie.com/b2767dcc95782fac1b79fbc81d634164?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -169,19 +156,6 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/bullet-train-melonaid-s-h-live-badder-1g"
   },
   {
-    "name": "Cheeba Chews | Fruit Burst (H) Live Rosin Taffy | 10 Pack (100mg)",
-    "brand": "Cheeba Chews®",
-    "img": "https://images.dutchie.com/f9e5e50383876462aa97ae28852e6085?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$14.40",
-    "was": "$24.00",
-    "deal": "40% off",
-    "thc": null,
-    "strain": null,
-    "category": "Specials",
-    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fcheeba-chews-fruit-burst-h-live-rosin-taffy-10-pack-100mg",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/cheeba-chews-fruit-burst-h-live-rosin-taffy-10-pack-100mg"
-  },
-  {
     "name": "Cheeba Chews | Orange Bliss 4:4:1 (THC:CBG:THCV) Taffy | 10 Pack (100mg)",
     "brand": "Cheeba Chews®",
     "img": "https://images.dutchie.com/d9644cbd2c36fa9b7c606c91e7fb8d34?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -219,19 +193,6 @@
     "category": "Specials",
     "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fedie-parker-gn-waterbed-i-distillate-cart-1g",
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/edie-parker-gn-waterbed-i-distillate-cart-1g"
-  },
-  {
-    "name": "Goodies | Blue Raspberry Dream (H) Infused Pre Roll | 1g",
-    "brand": "Goodies",
-    "img": "https://images.dutchie.com/3cc58ea4e9a8c4a34d6f3ae75416a33c?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$9.60",
-    "was": "$16.00",
-    "deal": "40% off",
-    "thc": "41.52%",
-    "strain": "Hybrid",
-    "category": "Specials",
-    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fgoodies-blue-raspberry-dream-h-infused-pre-roll-1g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/goodies-blue-raspberry-dream-h-infused-pre-roll-1g"
   },
   {
     "name": "Goodies | Grandaddy Grape (I-H) Infused Pre Roll | 1g",
@@ -442,19 +403,6 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/onyx-cherry-timber-h-cold-cure-live-rosin-1g"
   },
   {
-    "name": "Onyx | One Peach (H) Solventless Gummies | 10 Pack (100mg)",
-    "brand": "Onyx",
-    "img": "https://images.dutchie.com/8ad3d39d1e2bf2e46351ce5461380d8d?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$14.40",
-    "was": "$24.00",
-    "deal": "40% off",
-    "thc": "100 mg",
-    "strain": "Hybrid",
-    "category": "Specials",
-    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fonyx-one-peach-h-solventless-gummies-10-pack-100mg",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/onyx-one-peach-h-solventless-gummies-10-pack-100mg"
-  },
-  {
     "name": "Revelry | Sunset Dream (I) Pre Rolls | 2 Pack (1g)",
     "brand": "Revelry",
     "img": "https://images.dutchie.com/72e84b96772c71b812fe30cbcd555f66?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -648,5 +596,57 @@
     "category": "Specials",
     "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fwoodstock-diesel-kush-h-ready-to-roll-shake-4g",
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/woodstock-diesel-kush-h-ready-to-roll-shake-4g"
+  },
+  {
+    "name": "Woodstock | OG Chem (I-H) Cured Resin Disposable | 1g",
+    "brand": "Woodstock",
+    "img": "https://images.dutchie.com/17a9ba5b7b5dec2af5d61d40aee42c1f?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$43.20",
+    "was": "$72.00",
+    "deal": "40% off",
+    "thc": "68.12%",
+    "strain": "Indica-Hybrid",
+    "category": "Specials",
+    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fwoodstock-og-chem-i-h-cured-resin-disposable-1g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/woodstock-og-chem-i-h-cured-resin-disposable-1g"
+  },
+  {
+    "name": "Woodstock | Picasso Moon (S) Cured Resin Disposable | 1g",
+    "brand": "Woodstock",
+    "img": "https://images.dutchie.com/17a9ba5b7b5dec2af5d61d40aee42c1f?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$43.20",
+    "was": "$72.00",
+    "deal": "40% off",
+    "thc": "71.35%",
+    "strain": "Sativa",
+    "category": "Specials",
+    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fwoodstock-picasso-moon-s-cured-resin-disposable-1g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/woodstock-picasso-moon-s-cured-resin-disposable-1g"
+  },
+  {
+    "name": "Woodstock | Picasso Moon (S) Ready to Roll Shake | 4g",
+    "brand": "Woodstock",
+    "img": "https://images.dutchie.com/db6eade78bea1a8ff080b724832102d8?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$26.40",
+    "was": "$44.00",
+    "deal": "40% off",
+    "thc": "24.9%",
+    "strain": "Sativa",
+    "category": "Specials",
+    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fwoodstock-picasso-moon-s-ready-to-roll-shake-4g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/woodstock-picasso-moon-s-ready-to-roll-shake-4g"
+  },
+  {
+    "name": "Woodstock | Sugar Breath (H) Cured Resin Disposable | 1g",
+    "brand": "Woodstock",
+    "img": "https://images.dutchie.com/80d9d347d38b67e9d3a158dd0176fdf7?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$43.20",
+    "was": "$72.00",
+    "deal": "40% off",
+    "thc": "70.99%",
+    "strain": "Hybrid",
+    "category": "Specials",
+    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fwoodstock-sugar-breath-h-cured-resin-disposable-1g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/woodstock-sugar-breath-h-cured-resin-disposable-1g"
   }
 ]
