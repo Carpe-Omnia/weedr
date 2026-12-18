@@ -11,26 +11,15 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/onyx-jelly-donutz-live-resin-hte-1g-vc"
   },
   {
-    "name": "Fernway | Mochi | Live Resin | Traveler Vape | 1g AIO",
+    "name": "Fernway | Mochi (Live) | 1g AIO",
     "brand": "Fernway",
     "img": "https://images.dutchie.com/4c4221902dd158393001f30dd47e1dc1?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=104&w=104",
     "price": "$49.00",
     "thc": "80.46%",
     "strain": "Sativa",
     "category": "New Arrivals",
-    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Ffernway-mochi-live-resin-traveler-vape-1g-aio",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/fernway-mochi-live-resin-traveler-vape-1g-aio"
-  },
-  {
-    "name": "Noble Valley | JOMO #19 | 7g",
-    "brand": "Noble Valley Harvest Company",
-    "img": "https://images.dutchie.com/a98956ae7372c2bad5a3bbed68b229e7?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=104&w=104",
-    "price": "$56.00",
-    "thc": "27.45%",
-    "strain": "Hybrid",
-    "category": "New Arrivals",
-    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fnoble-valley-jomo-19-7g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/noble-valley-jomo-19-7g"
+    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Ffernway-mochi-live-1g-aio",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/fernway-mochi-live-1g-aio"
   },
   {
     "name": "Noble Valley | Wingsuit #3 | 7g",
@@ -44,15 +33,15 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/noble-valley-wingsuit-3-7g"
   },
   {
-    "name": "Lost Farm | Strawberry Lemonade x Hazy Cookies | 10pk | 100mg",
-    "brand": "Lost Farm",
-    "img": "https://dutchie-images.s3.amazonaws.com/6434db01af20b7bebe8246fb7075f2a3?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$21.00",
-    "thc": "9.36%",
-    "strain": "Sativa",
-    "category": "Staff Picks",
-    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Flost-farm-strawberry-lemonade-x-hazy-cookies-10pk-100mg",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/lost-farm-strawberry-lemonade-x-hazy-cookies-10pk-100mg"
+    "name": "Noble Valley | JOMO #19 | 7g",
+    "brand": "Noble Valley Harvest Company",
+    "img": "https://images.dutchie.com/a98956ae7372c2bad5a3bbed68b229e7?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=104&w=104",
+    "price": "$56.00",
+    "thc": "27.45%",
+    "strain": "Hybrid",
+    "category": "New Arrivals",
+    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fnoble-valley-jomo-19-7g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/noble-valley-jomo-19-7g"
   },
   {
     "name": "Goodies | Social | 5pk | 2.5g",
@@ -64,6 +53,17 @@
     "category": "Staff Picks",
     "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fgoodies-social-5pk-2-5g",
     "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/goodies-social-5pk-2-5g"
+  },
+  {
+    "name": "Lost Farm | Strawberry Lemonade x Hazy Cookies | Live Resin | 10pk | 100mg",
+    "brand": "Lost Farm",
+    "img": "https://dutchie-images.s3.amazonaws.com/6434db01af20b7bebe8246fb7075f2a3?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$21.00",
+    "thc": "9.36%",
+    "strain": "Sativa",
+    "category": "Staff Picks",
+    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Flost-farm-strawberry-lemonade-x-hazy-cookies-live-resin-10pk-100mg",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/lost-farm-strawberry-lemonade-x-hazy-cookies-live-resin-10pk-100mg"
   },
   {
     "name": "Lost Farm | Juicy Peach  x GSC Sherbet | Live Resin | 10pk | 100mg",
