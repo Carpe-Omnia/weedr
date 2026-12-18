@@ -48,18 +48,6 @@
     "url": "https://jerseymeds.com/shop/find/find-berry-medley-mixed-buds-28g"
   },
   {
-    "name": "Goodies by Niche | Flow | 5pk Pre-Rolls | 2.5g",
-    "brand": "Goodies by Niche",
-    "img": "https://dispense-images.imgix.net/dda6a795a497b2e179b0b14b5495d9f6.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$25.00",
-    "was": "$50.00",
-    "deal": "50% off",
-    "thc": "28.47%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/goodies-by-niche/goodies-flow-5pk-pre-rolls-25g"
-  },
-  {
     "name": "Essence | Lemon Pastries | Flower | 3.5g",
     "brand": "Essence",
     "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_0c0933bd-94aa-4f4d-b6ac-148b4a2e9217.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
@@ -106,6 +94,42 @@
     "strain": "Indica",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/find/find-pineapple-99-mixed-buds-28g"
+  },
+  {
+    "name": "Capitol Extracts | Jon Bond Gelato | Disposable Vape | 1g",
+    "brand": "Capitol Extracts",
+    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_b7984469-430d-405b-980a-059d4e1706fa.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$25.00",
+    "was": "$50.00",
+    "deal": "50% off",
+    "thc": "76.33%",
+    "strain": "Hybrid",
+    "category": "Best Deals",
+    "url": "https://jerseymeds.com/shop/capitol-extracts/capitol-extracts-jon-bond-gelato-disposable-vape-1g"
+  },
+  {
+    "name": "Capitol Extracts | Hashbury Park | Disposable Vape | 1g",
+    "brand": "Capitol Extracts",
+    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_6697d532-c7fd-4334-b727-511eacd9d3c3.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$25.00",
+    "was": "$50.00",
+    "deal": "50% off",
+    "thc": "73.98%",
+    "strain": "Sativa",
+    "category": "Best Deals",
+    "url": "https://jerseymeds.com/shop/capitol-extracts/capitol-extracts-hashberry-park-disposable-vape-1g"
+  },
+  {
+    "name": "Capitol Extracts | Lemon in the USA | Disposable Vape | 1g",
+    "brand": "Capitol Extracts",
+    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_1676a9ca-4af6-45af-8581-54f0b2ea30db.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$25.00",
+    "was": "$50.00",
+    "deal": "50% off",
+    "thc": "75.71%",
+    "strain": "Sativa",
+    "category": "Best Deals",
+    "url": "https://jerseymeds.com/shop/capitol-extracts/capitol-extracts-lemon-in-the-usa-disposable-vape-1g"
   },
   {
     "name": "Hillview | Cereal Milk | Flower | 3.5g",
