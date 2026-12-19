@@ -1,16 +1,5 @@
 [
   {
-    "name": "Core Value | Peanut Butter & Jelly Bar | 100mg",
-    "brand": "Jersey Canna",
-    "img": "https://images.dutchie.com/dd1a89a01d6db5f81435ccdcfc54a3c3?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$22.00",
-    "thc": "100 mg",
-    "strain": "Hybrid",
-    "category": "Staff Picks",
-    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/core-value-peanut-butter-jelly-bar-100mg",
-    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/core-value-peanut-butter-jelly-bar-100mg"
-  },
-  {
     "name": "Rythm | Animal Face | 3.5g",
     "brand": "RYTHM",
     "img": "https://images.dutchie.com/0ad9686dd12feeb60e7b353811633388?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -42,6 +31,17 @@
     "category": "Staff Picks",
     "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/good-tide-grapefruit-10mg-x-10pk-1-1-1-thc-cbd-cbc-100mg",
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/good-tide-grapefruit-10mg-x-10pk-1-1-1-thc-cbd-cbc-100mg"
+  },
+  {
+    "name": "Core Value | Peanut Butter & Jelly Bar | 100mg",
+    "brand": "Jersey Canna",
+    "img": "https://images.dutchie.com/dd1a89a01d6db5f81435ccdcfc54a3c3?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$22.00",
+    "thc": "100 mg",
+    "strain": "Hybrid",
+    "category": "Staff Picks",
+    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/core-value-peanut-butter-jelly-bar-100mg",
+    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/core-value-peanut-butter-jelly-bar-100mg"
   },
   {
     "name": "VIBES | King Size Hemp Cones | 800pk",
@@ -99,17 +99,6 @@
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/canna-her-age-less-beauty-1-1-thc-cbd-20pk-100mg"
   },
   {
-    "name": "Core Value | Peanut Butter & Jelly Bar | 100mg",
-    "brand": "Jersey Canna",
-    "img": "https://images.dutchie.com/dd1a89a01d6db5f81435ccdcfc54a3c3?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$22.00",
-    "thc": "100 mg",
-    "strain": "Hybrid",
-    "category": "Specials",
-    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/core-value-peanut-butter-jelly-bar-100mg",
-    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/core-value-peanut-butter-jelly-bar-100mg"
-  },
-  {
     "name": "Rythm | Animal Face | 3.5g",
     "brand": "RYTHM",
     "img": "https://images.dutchie.com/0ad9686dd12feeb60e7b353811633388?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -141,6 +130,17 @@
     "category": "Specials",
     "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/good-tide-grapefruit-10mg-x-10pk-1-1-1-thc-cbd-cbc-100mg",
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/good-tide-grapefruit-10mg-x-10pk-1-1-1-thc-cbd-cbc-100mg"
+  },
+  {
+    "name": "Core Value | Peanut Butter & Jelly Bar | 100mg",
+    "brand": "Jersey Canna",
+    "img": "https://images.dutchie.com/dd1a89a01d6db5f81435ccdcfc54a3c3?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$22.00",
+    "thc": "100 mg",
+    "strain": "Hybrid",
+    "category": "Specials",
+    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/core-value-peanut-butter-jelly-bar-100mg",
+    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/core-value-peanut-butter-jelly-bar-100mg"
   },
   {
     "name": "VIBES | King Size Hemp Cones | 800pk",
@@ -196,17 +196,6 @@
     "category": "Specials",
     "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/canna-her-age-less-beauty-1-1-thc-cbd-20pk-100mg",
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/canna-her-age-less-beauty-1-1-thc-cbd-20pk-100mg"
-  },
-  {
-    "name": "Pantheon | Pablo's Revenge | 28g",
-    "brand": "Pantheon",
-    "img": "https://images.dutchie.com/5ef87cd3639ca7bc7438749d4b613f78?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$200.00",
-    "thc": "21.91%",
-    "strain": "Indica-Hybrid",
-    "category": "Specials",
-    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-pablo-s-revenge-28g",
-    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-pablo-s-revenge-28g"
   },
   {
     "name": "Pantheon | Vader OG | 14g",
@@ -220,6 +209,28 @@
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-vader-og-14g"
   },
   {
+    "name": "Pantheon | Pablo's Revenge | 28g",
+    "brand": "Pantheon",
+    "img": "https://images.dutchie.com/5ef87cd3639ca7bc7438749d4b613f78?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$200.00",
+    "thc": "21.91%",
+    "strain": "Indica-Hybrid",
+    "category": "Specials",
+    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-pablo-s-revenge-28g",
+    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-pablo-s-revenge-28g"
+  },
+  {
+    "name": "Garden Greens | Moonbow X Gorilla Glue #4 | 7g",
+    "brand": "Garden Greens",
+    "img": "https://images.dutchie.com/10348a18ebc7472018fec96970aaf794?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$80.00",
+    "thc": "26.39%",
+    "strain": "Hybrid",
+    "category": "Specials",
+    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/garden-greens-moonbow-x-gorilla-glue-4-7g",
+    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/garden-greens-moonbow-x-gorilla-glue-4-7g"
+  },
+  {
     "name": "Pantheon | Strawberry Madness | 14g",
     "brand": "Pantheon",
     "img": "https://images.dutchie.com/2c4199f73faa044ef192e4f1b421d044?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -231,21 +242,10 @@
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-strawberry-madness-14g"
   },
   {
-    "name": "Pantheon | Oreoz Blizzard | 14g",
-    "brand": "Pantheon",
-    "img": "https://images.dutchie.com/2c4199f73faa044ef192e4f1b421d044?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$130.00",
-    "thc": "18.31%",
-    "strain": "Indica",
-    "category": "Specials",
-    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-oreoz-blizzard-14g",
-    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-oreoz-blizzard-14g"
-  },
-  {
     "name": "Dogwalkers - Mini Dogs | Afternoon Delight #4 | 5pk x 0.35g | Pre-Rolls",
     "brand": "Dogwalkers",
     "img": "https://images.dutchie.com/284ed2fe91798ae8c554f7c26d466a30?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$30.00",
+    "price": "$24.00",
     "thc": "34.36%",
     "strain": "Hybrid",
     "category": "Specials",
@@ -256,7 +256,7 @@
     "name": "Dogwalkers - Mini Dogs | VelcroZ | 5 x 0.35g  Pre-Rolls",
     "brand": "Dogwalkers",
     "img": "https://images.dutchie.com/92e2b51cc709063077894ab78b3a2c57?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$30.00",
+    "price": "$24.00",
     "thc": "33.19%",
     "strain": "Hybrid",
     "category": "Specials",
@@ -264,10 +264,21 @@
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/dogwalkers-mini-dogs-velcroz-5-x-0-35g-pre-rolls"
   },
   {
+    "name": "Old Pal | Phantom Jack | 14 x 0.5g | Pre-Rolls",
+    "brand": "Old Pal",
+    "img": "https://images.dutchie.com/41315857a86f7374c9931f591f9aed28?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$44.00",
+    "thc": "31.39%",
+    "strain": "Indica",
+    "category": "Specials",
+    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/old-pal-phantom-jack-14-x-0-5g-pre-rolls",
+    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/old-pal-phantom-jack-14-x-0-5g-pre-rolls"
+  },
+  {
     "name": "Strawberry Shortcake | Infused Pre-Roll | Indica | 1g",
     "brand": "RYTHM",
     "img": "https://images.dutchie.com/386591eeab5e4a58fd4a82e2e5db3678?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$25.00",
+    "price": "$20.00",
     "thc": "48.69%",
     "strain": "Indica",
     "category": "Specials",
@@ -278,7 +289,7 @@
     "name": "Pete's Farmstand | Aloha Fizz | 1g | Pre-Roll",
     "brand": "Pete's Farmstand",
     "img": "https://images.dutchie.com/0044642722e596ceba5285f66588d6d5?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$10.00",
+    "price": "$8.00",
     "thc": "27.6%",
     "strain": "Sativa-Hybrid",
     "category": "Specials",
@@ -286,37 +297,26 @@
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pete-s-farmstand-aloha-fizz-1g-pre-roll"
   },
   {
-    "name": "Dogwalkers - Big Dog | Animal Scout #10 | 1g | Single Pre-Roll",
-    "brand": "Dogwalkers",
-    "img": "https://images.dutchie.com/5198447b47f95f1ee131d18992308588?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$15.00",
-    "thc": "30.76%",
+    "name": "Pantheon | Vader OG | 3pk | 1g Pre Rolls",
+    "brand": "Pantheon",
+    "img": "https://images.dutchie.com/2c4199f73faa044ef192e4f1b421d044?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$36.00",
+    "thc": "20.31%",
     "strain": "Indica",
     "category": "Specials",
-    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/dogwalkers-big-dog-animal-scout-10-1g-single-pre-roll",
-    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/dogwalkers-big-dog-animal-scout-10-1g-single-pre-roll"
+    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-vader-og-3pk-1g-pre-rolls",
+    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-vader-og-3pk-1g-pre-rolls"
   },
   {
-    "name": "Old Pal | Phantom Jack | 14 x 0.5g | Pre-Rolls",
-    "brand": "Old Pal",
-    "img": "https://images.dutchie.com/41315857a86f7374c9931f591f9aed28?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$55.00",
-    "thc": "31.39%",
+    "name": "Garden Greens | Ice Wookie | 5 x 0.5g | Pre-Rolls",
+    "brand": "Garden Greens",
+    "img": "https://images.dutchie.com/3f7d2a6bb893e5bdb581191ec4f6728b?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$36.00",
+    "thc": "28.23%",
     "strain": "Indica",
     "category": "Specials",
-    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/old-pal-phantom-jack-14-x-0-5g-pre-rolls",
-    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/old-pal-phantom-jack-14-x-0-5g-pre-rolls"
-  },
-  {
-    "name": "Pete's Farmstand | Silk Road | 1g | Single Pre-roll",
-    "brand": "Pete's Farmstand",
-    "img": "https://images.dutchie.com/599e984e5c036a0c13535418d19cefef?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$14.00",
-    "thc": "29.36%",
-    "strain": "Sativa",
-    "category": "Specials",
-    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pete-s-farmstand-silk-road-1g-single-pre-roll",
-    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pete-s-farmstand-silk-road-1g-single-pre-roll"
+    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/garden-greens-ice-wookie-5-x-0-5g-pre-rolls",
+    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/garden-greens-ice-wookie-5-x-0-5g-pre-rolls"
   },
   {
     "name": "Rythm | Watermelon | Live Rosin | 10mg x 10pk | 100mg",
@@ -352,17 +352,6 @@
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/wyld-sour-apple-10mg-x-10pk-100mg"
   },
   {
-    "name": "Rythm | Pineapple Express | Liquid Diamonds | 1g | Disposable",
-    "brand": "RYTHM",
-    "img": "https://images.dutchie.com/00626ca2b153e22b1e26aa6e15f7e64c?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$63.00",
-    "thc": "91.6%",
-    "strain": "Hybrid",
-    "category": "Specials",
-    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/rythm-pineapple-express-liquid-diamonds-1g-disposable",
-    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/rythm-pineapple-express-liquid-diamonds-1g-disposable"
-  },
-  {
     "name": "Rythm | Maui Wowie | Liquid Diamonds | 1g | Disposable",
     "brand": "RYTHM",
     "img": "https://images.dutchie.com/8e271bde7e92766ac013316a23b7fd98?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -396,17 +385,6 @@
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/shine-ghost-train-haze-2g-disposable"
   },
   {
-    "name": "&Shine | Wedding Cake | 2g | Disposable",
-    "brand": "&Shine",
-    "img": "https://images.dutchie.com/71cb950d5643114fe6c7a4e03a84dfea?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$65.00",
-    "thc": "88.08%",
-    "strain": "Hybrid",
-    "category": "Specials",
-    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/shine-wedding-cake-2g-disposable",
-    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/shine-wedding-cake-2g-disposable"
-  },
-  {
     "name": "&Shine | Tropic Thunder | 2g | Disposable",
     "brand": "&Shine",
     "img": "https://images.dutchie.com/71cb950d5643114fe6c7a4e03a84dfea?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -418,15 +396,37 @@
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/shine-tropic-thunder-2g-disposable"
   },
   {
-    "name": "Fernway | Glass Slipper | Live Resin | 1g | Traveler Pro",
-    "brand": "Fernway",
-    "img": "https://images.dutchie.com/daac7d9121306617331697f171db55fe?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$70.00",
-    "thc": "80.45%",
+    "name": "Rythm | Animal Scout #10 | Live Resin | 1g | Vape Cart",
+    "brand": "RYTHM",
+    "img": "https://images.dutchie.com/75abde3dfeb18b7d01dc4f41d91d5a9d?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$50.00",
+    "thc": "79.74%",
+    "strain": "Indica",
+    "category": "Specials",
+    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/rythm-animal-scout-10-live-resin-1g-vape-cart",
+    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/rythm-animal-scout-10-live-resin-1g-vape-cart"
+  },
+  {
+    "name": "&Shine | Wedding Cake | 2g | Disposable",
+    "brand": "&Shine",
+    "img": "https://images.dutchie.com/71cb950d5643114fe6c7a4e03a84dfea?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$65.00",
+    "thc": "88.08%",
     "strain": "Hybrid",
     "category": "Specials",
-    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/fernway-glass-slipper-live-resin-1g-traveler-pro",
-    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/fernway-glass-slipper-live-resin-1g-traveler-pro"
+    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/shine-wedding-cake-2g-disposable",
+    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/shine-wedding-cake-2g-disposable"
+  },
+  {
+    "name": "Fernway | Red Headed Stranger | 1g | Vape Cart",
+    "brand": "Fernway",
+    "img": "https://images.dutchie.com/c570d5a43512f6a9de3ef88c1aed2f5f?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$60.00",
+    "thc": "82.8%",
+    "strain": "Sativa",
+    "category": "Specials",
+    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/fernway-red-headed-stranger-1g-vape-cart",
+    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/fernway-red-headed-stranger-1g-vape-cart"
   },
   {
     "name": "Rythm | Rose Gold Runtz | Live Rosin | 1g",
@@ -451,17 +451,6 @@
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/rythm-animal-scout-live-rosin-1g"
   },
   {
-    "name": "Rythm | Fantasy Melonz | Live Rosin | 1g",
-    "brand": "RYTHM",
-    "img": "https://images.dutchie.com/d2ef72ae89694d647c448c27ed99fd3d?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$65.00",
-    "thc": "72.01%",
-    "strain": "Hybrid",
-    "category": "Specials",
-    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/rythm-fantasy-melonz-live-rosin-1g",
-    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/rythm-fantasy-melonz-live-rosin-1g"
-  },
-  {
     "name": "Rythm | Dulce De Uva | Live Rosin | 1g",
     "brand": "RYTHM",
     "img": "https://images.dutchie.com/f7db8c317ea8ac5e4d583bcd41e50620?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -471,6 +460,17 @@
     "category": "Specials",
     "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/rythm-dulce-de-uva-live-rosin-1g",
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/rythm-dulce-de-uva-live-rosin-1g"
+  },
+  {
+    "name": "Rythm | Fantasy Melonz | Live Rosin | 1g",
+    "brand": "RYTHM",
+    "img": "https://images.dutchie.com/d2ef72ae89694d647c448c27ed99fd3d?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$65.00",
+    "thc": "72.01%",
+    "strain": "Hybrid",
+    "category": "Specials",
+    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/rythm-fantasy-melonz-live-rosin-1g",
+    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/rythm-fantasy-melonz-live-rosin-1g"
   },
   {
     "name": "Special Blue | 5X Butane",
@@ -561,17 +561,6 @@
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-egg-roll-3-5g"
   },
   {
-    "name": "Pantheon | Pablo's Revenge | 28g",
-    "brand": "Pantheon",
-    "img": "https://images.dutchie.com/5ef87cd3639ca7bc7438749d4b613f78?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$200.00",
-    "thc": "21.91%",
-    "strain": "Indica-Hybrid",
-    "category": "Popular Flower",
-    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-pablo-s-revenge-28g",
-    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-pablo-s-revenge-28g"
-  },
-  {
     "name": "Pantheon | Vader OG | 14g",
     "brand": "Pantheon",
     "img": "https://images.dutchie.com/2c4199f73faa044ef192e4f1b421d044?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -583,6 +572,28 @@
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-vader-og-14g"
   },
   {
+    "name": "Pantheon | Pablo's Revenge | 28g",
+    "brand": "Pantheon",
+    "img": "https://images.dutchie.com/5ef87cd3639ca7bc7438749d4b613f78?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$200.00",
+    "thc": "21.91%",
+    "strain": "Indica-Hybrid",
+    "category": "Popular Flower",
+    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-pablo-s-revenge-28g",
+    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-pablo-s-revenge-28g"
+  },
+  {
+    "name": "Garden Greens | Moonbow X Gorilla Glue #4 | 7g",
+    "brand": "Garden Greens",
+    "img": "https://images.dutchie.com/10348a18ebc7472018fec96970aaf794?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$80.00",
+    "thc": "26.39%",
+    "strain": "Hybrid",
+    "category": "Popular Flower",
+    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/garden-greens-moonbow-x-gorilla-glue-4-7g",
+    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/garden-greens-moonbow-x-gorilla-glue-4-7g"
+  },
+  {
     "name": "Pantheon | Strawberry Madness | 14g",
     "brand": "Pantheon",
     "img": "https://images.dutchie.com/2c4199f73faa044ef192e4f1b421d044?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -592,17 +603,6 @@
     "category": "Popular Flower",
     "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-strawberry-madness-14g",
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-strawberry-madness-14g"
-  },
-  {
-    "name": "Pantheon | Oreoz Blizzard | 14g",
-    "brand": "Pantheon",
-    "img": "https://images.dutchie.com/2c4199f73faa044ef192e4f1b421d044?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$130.00",
-    "thc": "18.31%",
-    "strain": "Indica",
-    "category": "Popular Flower",
-    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-oreoz-blizzard-14g",
-    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-oreoz-blizzard-14g"
   },
   {
     "name": "Full Tilt | Uncle Larry | 3.5g",
@@ -649,6 +649,17 @@
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/rythm-l-orange-3-5g"
   },
   {
+    "name": "Pantheon | SFV OG | 14g",
+    "brand": "Pantheon",
+    "img": "https://images.dutchie.com/1185566a91dfb80660a4739cacc30aba?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$104.00",
+    "thc": "22.2%",
+    "strain": "Indica-Hybrid",
+    "category": "Popular Flower",
+    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-sfv-og-14g",
+    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-sfv-og-14g"
+  },
+  {
     "name": "Pantheon | Gas Basket | 3.5g",
     "brand": "Pantheon",
     "img": "https://images.dutchie.com/39fd68086b31b695acf8d32d552efaa5?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -660,17 +671,6 @@
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-gas-basket-3-5g"
   },
   {
-    "name": "Rythm | Afternoon Delight #4 | 3.5g",
-    "brand": "RYTHM",
-    "img": "https://dutchie-images.s3.amazonaws.com/657310266b825d9d34a4d0a692baafb9?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$55.00",
-    "thc": "32.23%",
-    "strain": "Hybrid",
-    "category": "Popular Flower",
-    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/rythm-afternoon-delight-4-3-5g",
-    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/rythm-afternoon-delight-4-3-5g"
-  },
-  {
     "name": "Full Tilt | Unicorn Poop | 3.5g",
     "brand": "Full Tilt Labs",
     "img": "https://images.dutchie.com/6817746abe6d8df956dda644f801f087?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -680,6 +680,17 @@
     "category": "Popular Flower",
     "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/full-tilt-unicorn-poop-3-5g",
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/full-tilt-unicorn-poop-3-5g"
+  },
+  {
+    "name": "Rythm | Afternoon Delight #4 | 3.5g",
+    "brand": "RYTHM",
+    "img": "https://dutchie-images.s3.amazonaws.com/657310266b825d9d34a4d0a692baafb9?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$55.00",
+    "thc": "32.23%",
+    "strain": "Hybrid",
+    "category": "Popular Flower",
+    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/rythm-afternoon-delight-4-3-5g",
+    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/rythm-afternoon-delight-4-3-5g"
   },
   {
     "name": "Pantheon | Yummy Yummy 3.5g",
@@ -790,16 +801,5 @@
     "category": "Popular Flower",
     "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/rythm-scotch-soda-3-5g",
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/rythm-scotch-soda-3-5g"
-  },
-  {
-    "name": "Park's Grove | Rozay | 3.5g",
-    "brand": "Parks Grove",
-    "img": "https://images.dutchie.com/d54d81a5cd0df460082606a3f56323d9?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$44.00",
-    "thc": "23%",
-    "strain": "Sativa-Hybrid",
-    "category": "Popular Flower",
-    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/park-s-grove-rozay-3-5g",
-    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/park-s-grove-rozay-3-5g"
   }
 ]
