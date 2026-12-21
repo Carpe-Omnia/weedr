@@ -1,41 +1,5 @@
 [
   {
-    "name": "Strike | Thunder Punch | 510 Cartridge | 1g",
-    "brand": "Strike",
-    "img": "https://dispense-images.imgix.net/e2075dbd8d4324f9_3438893b-8a4e-4ce8-9e2d-d9807346f57b?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$20.00",
-    "was": "$50.00",
-    "deal": "60% off",
-    "thc": "85.52%",
-    "strain": null,
-    "category": "On The Go",
-    "url": "https://gsngdispensary.com/shop/strike/strike-thunder-punch-510-cartridge-1g"
-  },
-  {
-    "name": "High Wired | Original Headband | Live Liquid Diamonds | Disposable Vape | 1.0g",
-    "brand": "High Wired",
-    "img": "https://dispense-images.imgix.net/e2075dbd8d4324f9_1dd79a60-7077-479d-b25b-83b2843d4586?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$32.00",
-    "was": "$80.00",
-    "deal": "60% off",
-    "thc": "90.64%",
-    "strain": "Sativa",
-    "category": "On The Go",
-    "url": "https://gsngdispensary.com/shop/high-wired/high-wired-original-headband-live-liquid-diamonds-disposable-vape-10g-4"
-  },
-  {
-    "name": "High Wired | Banana Daddy | Infused | 5PK | Pre-Rolls | 1.75g",
-    "brand": "High Wired",
-    "img": "https://dispense-images.imgix.net/e2075dbd8d4324f9_8a4c186f-2903-411d-b555-b9007ba54130?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$16.00",
-    "was": "$40.00",
-    "deal": "60% off",
-    "thc": "THCa 60.49%",
-    "strain": "Hybrid",
-    "category": "On The Go",
-    "url": "https://gsngdispensary.com/shop/high-wired/high-wired-banana-daddy-clips-infused-pre-rolls-5-pack-175g"
-  },
-  {
     "name": "Allday | Orange Cannoli | Flower | 7.0g",
     "brand": "Allday",
     "img": "https://dispense-images.imgix.net/e2075dbd8d4324f9_191db4e7-3a5c-49fa-ad47-a3cb6494dcd9?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
@@ -286,30 +250,6 @@
     "strain": "Hybrid",
     "category": "On The Go",
     "url": "https://gsngdispensary.com/shop/grassroots/grassroots-lemon-cherry-gelato-diamond-infused-preroll-1g"
-  },
-  {
-    "name": "Grassroots | Acapulco Gold | Diamond Infused | Preroll | 1g",
-    "brand": "Grassroots",
-    "img": "https://dispense-images.imgix.net/e2075dbd8d4324f9_a16b207c-88cc-4e97-a75d-6036cede2ae9?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$10.00",
-    "was": "$25.00",
-    "deal": "60% off",
-    "thc": "THCa 42.81%",
-    "strain": "Sativa",
-    "category": "On The Go",
-    "url": "https://gsngdispensary.com/shop/grassroots/grassroots-acapulco-gold-diamond-infused-preroll-1g"
-  },
-  {
-    "name": "Grassroots | Lemon Cherry Gelato | Diamond Infused | 5 Pack Preroll | 2g",
-    "brand": "Grassroots",
-    "img": "https://dispense-images.imgix.net/e2075dbd8d4324f9_991e2cce-49c0-426c-b1c2-ab3f7dc4c9f3?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$20.00",
-    "was": "$50.00",
-    "deal": "60% off",
-    "thc": "THCa 45.28%",
-    "strain": "Hybrid",
-    "category": "On The Go",
-    "url": "https://gsngdispensary.com/shop/grassroots/grassroots-lemon-cherry-gelato-diamond-infused-5-pack-preroll-2g"
   },
   {
     "name": "Allday | Total Eclipse | 5pk | Pre-Roll 2.5g",
