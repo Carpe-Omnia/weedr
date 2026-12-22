@@ -1,5 +1,17 @@
 [
   {
+    "name": "FIND | Berry Medley | Mixed Buds | 28g",
+    "brand": "FIND",
+    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_ea63778f-0cb0-4be4-af4f-56d75b7ce2ac.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$90.00",
+    "was": "$180.00",
+    "deal": "50% off",
+    "thc": "19.36%",
+    "strain": "Sativa",
+    "category": "Best Deals",
+    "url": "https://jerseymeds.com/shop/find/find-berry-medley-mixed-buds-28g"
+  },
+  {
     "name": "Growfather | Fast Energy | Pink Lemonade | 10pk | 100mg",
     "brand": "Growfather",
     "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_72e853ad-90b5-4d5e-92b4-5e75d1f93848.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
@@ -12,16 +24,40 @@
     "url": "https://jerseymeds.com/shop/growfather/growfather-fast-energy-pink-lemonade-10pk-100mg"
   },
   {
-    "name": "DIME | Berry White | Disposable | 2g",
-    "brand": "DIME",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_9a3f500b-ceeb-4263-aaea-ea5c0e4cf564.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$50.00",
-    "was": "$100.00",
+    "name": "Camino Sours | Orchard Peach 'Balance' 1:1 | Gummies | 10 pk | 100mg",
+    "brand": "Camino",
+    "img": "https://dispense-images.imgix.net/389c2c4a3868ae39cb9c36038c364a91_854127ce-6594-4d5b-8876-4ec41bba784a--534bbdd9-6ceb-40ec-a3db-797f6fa10e7b.jpeg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$15.60",
+    "was": "$26.00",
+    "deal": "40% off",
+    "thc": "0.25%",
+    "strain": "Hybrid",
+    "category": "Best Deals",
+    "url": "https://jerseymeds.com/shop/camino/camino-sours-orchard-peach-balance-1-1-gummies-20-pk-100mg"
+  },
+  {
+    "name": "Select | Passion Fruit | Bites | 10 pack | 100mg",
+    "brand": "Select",
+    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_93e15f1b-bad3-4bf6-8476-e09d5f615c25.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$12.50",
+    "was": "$25.00",
     "deal": "50% off",
-    "thc": "78.79%",
+    "thc": "0.31%",
+    "strain": "Sativa",
+    "category": "Best Deals",
+    "url": "https://jerseymeds.com/shop/select/select-passion-fruit-bites-10-pack-100mg"
+  },
+  {
+    "name": "Select | Blueberry | Bites | 10 pack | 100mg",
+    "brand": "Select",
+    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_c2822481-d2c7-4a3e-9950-9d95023846ea.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$12.50",
+    "was": "$25.00",
+    "deal": "50% off",
+    "thc": "0.33%",
     "strain": "Indica",
     "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/dime/dime-berry-white-disposable-2g"
+    "url": "https://jerseymeds.com/shop/select/select-bites-blueberry-10-pack-100mg"
   },
   {
     "name": "Later Days | Wild Blueberry | Disposable | 2g",
@@ -34,18 +70,6 @@
     "strain": "Indica",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/later-days/later-days-wild-blueberry-disposable-2g"
-  },
-  {
-    "name": "FIND | Berry Medley | Mixed Buds | 28g",
-    "brand": "FIND",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_ea63778f-0cb0-4be4-af4f-56d75b7ce2ac.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$90.00",
-    "was": "$180.00",
-    "deal": "50% off",
-    "thc": "19.36%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/find/find-berry-medley-mixed-buds-28g"
   },
   {
     "name": "Bud's | Georgia Pie | Preground Flower | 28g",
@@ -82,18 +106,6 @@
     "strain": "Sativa",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/avexia/avexia-klik-b52-bomber-rso-1g"
-  },
-  {
-    "name": "Select | Passion Fruit | Bites | 10 pack | 100mg",
-    "brand": "Select",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_93e15f1b-bad3-4bf6-8476-e09d5f615c25.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$12.50",
-    "was": "$25.00",
-    "deal": "50% off",
-    "thc": "0.31%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/select/select-passion-fruit-bites-10-pack-100mg"
   },
   {
     "name": "Shnicks Shnacks | Birthday Cake | Flower | 3.5g",
@@ -334,18 +346,6 @@
     "strain": "Indica",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/grown-rogue/grown-rogue-deep-space-pre-roll-1g"
-  },
-  {
-    "name": "Select | Blueberry | Bites | 10 pack | 100mg",
-    "brand": "Select",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_c2822481-d2c7-4a3e-9950-9d95023846ea.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$15.00",
-    "was": "$25.00",
-    "deal": "40% off",
-    "thc": "0.33%",
-    "strain": "Indica",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/select/select-bites-blueberry-10-pack-100mg"
   },
   {
     "name": "Rythm | Garlic Drip | Popcorn Buds | 7g",
