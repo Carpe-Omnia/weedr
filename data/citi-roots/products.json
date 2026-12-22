@@ -44,17 +44,6 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/noble-valley-jomo-19-7g"
   },
   {
-    "name": "My Dad's Stash | TangiLand | 3.5g",
-    "brand": "My Dad's Stash",
-    "img": "https://images.dutchie.com/377be5b5a5f186e3377ab9850e99d932?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$25.00",
-    "thc": "32.83%",
-    "strain": "Sativa-Hybrid",
-    "category": "Staff Picks",
-    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fmy-dad-s-stash-tangiland-3-5g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/my-dad-s-stash-tangiland-3-5g"
-  },
-  {
     "name": "Lost Farm | Juicy Peach  x GSC Sherbet | Live Resin | 10pk | 100mg",
     "brand": "Lost Farm",
     "img": "https://images.dutchie.com/7ca908b9698171672e100e6e171d2705?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -64,6 +53,17 @@
     "category": "Staff Picks",
     "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Flost-farm-juicy-peach-x-gsc-sherbet-live-resin-10pk-100mg",
     "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/lost-farm-juicy-peach-x-gsc-sherbet-live-resin-10pk-100mg"
+  },
+  {
+    "name": "My Dad's Stash | TangiLand | 3.5g",
+    "brand": "My Dad's Stash",
+    "img": "https://images.dutchie.com/377be5b5a5f186e3377ab9850e99d932?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$25.00",
+    "thc": "32.83%",
+    "strain": "Sativa-Hybrid",
+    "category": "Staff Picks",
+    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fmy-dad-s-stash-tangiland-3-5g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/my-dad-s-stash-tangiland-3-5g"
   },
   {
     "name": "Lost Farm | Strawberry Lemonade x Hazy Cookies | Live Resin | 10pk | 100mg",
