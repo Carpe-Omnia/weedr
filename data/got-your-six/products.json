@@ -198,17 +198,6 @@
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/canna-her-age-less-beauty-1-1-thc-cbd-20pk-100mg"
   },
   {
-    "name": "Garden Greens | Moonbow X Gorilla Glue #4 | 7g",
-    "brand": "Garden Greens",
-    "img": "https://images.dutchie.com/10348a18ebc7472018fec96970aaf794?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$80.00",
-    "thc": "26.39%",
-    "strain": "Hybrid",
-    "category": "Specials",
-    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/garden-greens-moonbow-x-gorilla-glue-4-7g",
-    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/garden-greens-moonbow-x-gorilla-glue-4-7g"
-  },
-  {
     "name": "Pantheon | SFV OG | 14g",
     "brand": "Pantheon",
     "img": "https://images.dutchie.com/1185566a91dfb80660a4739cacc30aba?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -240,6 +229,17 @@
     "category": "Specials",
     "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-vader-og-14g",
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-vader-og-14g"
+  },
+  {
+    "name": "Pantheon | Strawberry Madness | 14g",
+    "brand": "Pantheon",
+    "img": "https://images.dutchie.com/2c4199f73faa044ef192e4f1b421d044?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$130.00",
+    "thc": "14.83%",
+    "strain": "Sativa",
+    "category": "Specials",
+    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-strawberry-madness-14g",
+    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-strawberry-madness-14g"
   },
   {
     "name": "Garden Greens | Ice Wookie | 5 x 0.5g | Pre-Rolls",
@@ -561,17 +561,6 @@
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-egg-roll-3-5g"
   },
   {
-    "name": "Garden Greens | Moonbow X Gorilla Glue #4 | 7g",
-    "brand": "Garden Greens",
-    "img": "https://images.dutchie.com/10348a18ebc7472018fec96970aaf794?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$80.00",
-    "thc": "26.39%",
-    "strain": "Hybrid",
-    "category": "Popular Flower",
-    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/garden-greens-moonbow-x-gorilla-glue-4-7g",
-    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/garden-greens-moonbow-x-gorilla-glue-4-7g"
-  },
-  {
     "name": "Pantheon | SFV OG | 14g",
     "brand": "Pantheon",
     "img": "https://images.dutchie.com/1185566a91dfb80660a4739cacc30aba?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -801,5 +790,16 @@
     "category": "Popular Flower",
     "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/rythm-scotch-soda-3-5g",
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/rythm-scotch-soda-3-5g"
+  },
+  {
+    "name": "Rythm | Afternoon Delight #4 | 3.5g",
+    "brand": "RYTHM",
+    "img": "https://dutchie-images.s3.amazonaws.com/657310266b825d9d34a4d0a692baafb9?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$55.00",
+    "thc": "32.23%",
+    "strain": "Hybrid",
+    "category": "Popular Flower",
+    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/rythm-afternoon-delight-4-3-5g",
+    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/rythm-afternoon-delight-4-3-5g"
   }
 ]
