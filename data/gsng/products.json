@@ -1,24 +1,12 @@
 [
   {
-    "name": "Allday | Orange Cannoli | Flower | 7.0g",
-    "brand": "Allday",
-    "img": "https://dispense-images.imgix.net/e2075dbd8d4324f9_191db4e7-3a5c-49fa-ad47-a3cb6494dcd9?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$26.00",
-    "was": "$65.00",
-    "deal": "60% off",
-    "thc": "THCa 28.08%",
-    "strain": "Sativa",
-    "category": "On The Go",
-    "url": "https://gsngdispensary.com/shop/allday/allday-orange-cannoli-flower-70g"
-  },
-  {
     "name": "Allday | Papayamosa | 2pk | Pre-Roll | 1g",
     "brand": "Allday",
     "img": "https://dispense-images.imgix.net/ea64e50131f6f72d33590254c4f9afea_product_images_d0b1c364-dd3f-4b08-87ae-24bfd5541f2b_470c20b1-760d-465a-b701-3b0baa7eaba3_original.png?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
     "price": "$6.00",
     "was": "$15.00",
     "deal": "60% off",
-    "thc": "THCa 25.25%",
+    "thc": "THCa 25.85%",
     "strain": "Sativa",
     "category": "On The Go",
     "url": "https://gsngdispensary.com/shop/allday/allday-papayamosa-2pk-pre-roll-1g"
@@ -106,18 +94,6 @@
     "strain": "Hybrid",
     "category": "On The Go",
     "url": "https://gsngdispensary.com/shop/high-wired/high-wired-pave-clips-infused-pre-rolls-5-pack-175g-1"
-  },
-  {
-    "name": "High Wired | Gorilla Chem OG | Infused | Single | Pre-Roll | 1.0g",
-    "brand": "High Wired",
-    "img": "https://dispense-images.imgix.net/e2075dbd8d4324f9_4fbc6219-5e57-47b3-888c-37f77c83cfdb?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$9.60",
-    "was": "$24.00",
-    "deal": "60% off",
-    "thc": "THCa 50.68%",
-    "strain": "Sativa",
-    "category": "On The Go",
-    "url": "https://gsngdispensary.com/shop/high-wired/high-wired-gorilla-chem-og-infused-pre-rolls-single-10g"
   },
   {
     "name": "Grassroots | Blue Raspberry Kush | Diamond Infused | 5 Pack Preroll | 2g",
