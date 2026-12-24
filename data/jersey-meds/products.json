@@ -84,18 +84,6 @@
     "url": "https://jerseymeds.com/shop/strike/strike-strawberry-shortcake-vape-cartridge-1g"
   },
   {
-    "name": "Select | Passion Fruit | Bites | 10 pack | 100mg",
-    "brand": "Select",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_93e15f1b-bad3-4bf6-8476-e09d5f615c25.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$12.50",
-    "was": "$25.00",
-    "deal": "50% off",
-    "thc": "0.31%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/select/select-passion-fruit-bites-10-pack-100mg"
-  },
-  {
     "name": "Select | Blueberry | Bites | 10 pack | 100mg",
     "brand": "Select",
     "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_c2822481-d2c7-4a3e-9950-9d95023846ea.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
@@ -154,6 +142,18 @@
     "strain": "Indica",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/jays/lil-jays-purple-starfruit-5pk-pre-rolls-25g"
+  },
+  {
+    "name": "Camino | Sparkling Pear 'Social' 2:6 | CBD Gummies | 20 pk | 40mg",
+    "brand": "Camino",
+    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_1bff34b5-dd8a-450e-adfa-a50f1467a639.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$13.00",
+    "was": "$26.00",
+    "deal": "50% off",
+    "thc": "3.64%",
+    "strain": "Sativa Hybrid",
+    "category": "Best Deals",
+    "url": "https://jerseymeds.com/shop/camino/camino-sparkling-pear-social-2-6-cbd-gummies-20-pk-40mg"
   },
   {
     "name": "FIND | Agent Z | Mixed Buds | 28g",
@@ -286,18 +286,6 @@
     "strain": "Sativa",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/green-lightning/green-lightning-yellow-subaru-pre-roll-1g"
-  },
-  {
-    "name": "FIND | Cheddar Cheeze | Pre-Roll | 1g",
-    "brand": "FIND",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_b43d2a7d-d6da-4225-906c-6bac1f1ab1d3.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$7.50",
-    "was": "$15.00",
-    "deal": "50% off",
-    "thc": "27.34%",
-    "strain": "Indica",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/find/find-cheddar-cheeze-pre-roll-1g"
   },
   {
     "name": "Grown Rogue | Deep Space | Pre Roll | 1g",

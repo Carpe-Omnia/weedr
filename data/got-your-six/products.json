@@ -242,17 +242,6 @@
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/garden-greens-ice-wookie-5-x-0-5g-pre-rolls"
   },
   {
-    "name": "Pantheon | Vader OG | 3pk | 1g Pre Rolls",
-    "brand": "Pantheon",
-    "img": "https://images.dutchie.com/2c4199f73faa044ef192e4f1b421d044?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$33.75",
-    "thc": "20.31%",
-    "strain": "Indica",
-    "category": "Specials",
-    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-vader-og-3pk-1g-pre-rolls",
-    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-vader-og-3pk-1g-pre-rolls"
-  },
-  {
     "name": "Dogwalkers - Big Dog | Animal Scout #10 | 1g | Single Pre-Roll",
     "brand": "Dogwalkers",
     "img": "https://images.dutchie.com/5198447b47f95f1ee131d18992308588?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -297,15 +286,15 @@
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/dogwalkers-big-dog-purple-starfruit-1g-single-pre-roll"
   },
   {
-    "name": "Sour Cherry Indica Enhanced Gummies",
-    "brand": "Wyld",
-    "img": "https://images.dutchie.com/4fbdbde6d8a4b96ab4da8ed356afaa22?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$18.00",
-    "thc": "10.5%",
-    "strain": "Indica",
+    "name": "Garden Greens | 24K Diamond | 1g | Infused Pre-Roll",
+    "brand": "Garden Greens",
+    "img": "https://images.dutchie.com/6d13a5a49d93c610932898bdf6c44cf2?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$15.00",
+    "thc": "41.24%",
+    "strain": "Sativa-Hybrid",
     "category": "Specials",
-    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/sour-cherry-indica-enhanced-gummies-78112",
-    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/sour-cherry-indica-enhanced-gummies-78112"
+    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/garden-greens-24k-diamond-1g-infused-pre-roll",
+    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/garden-greens-24k-diamond-1g-infused-pre-roll"
   },
   {
     "name": "Sour Tangerine Hybrid Enhanced Gummies",
@@ -319,17 +308,6 @@
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/sour-tangerine-hybrid-enhanced-gummies-13688"
   },
   {
-    "name": "Rythm | Watermelon | Live Rosin | 10mg x 10pk | 100mg",
-    "brand": "RYTHM",
-    "img": "https://images.dutchie.com/635e3cf683757ab3f4217c9cba699370?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$18.75",
-    "thc": "100 mg",
-    "strain": "Indica",
-    "category": "Specials",
-    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/rythm-watermelon-live-rosin-10mg-x-10pk-100mg",
-    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/rythm-watermelon-live-rosin-10mg-x-10pk-100mg"
-  },
-  {
     "name": "WYLD | Sour Apple | 10mg x 10pk | 100mg",
     "brand": "Wyld",
     "img": "https://images.dutchie.com/1a6af3ba1d40563e1f2c556a98b150b6?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -339,6 +317,28 @@
     "category": "Specials",
     "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/wyld-sour-apple-10mg-x-10pk-100mg",
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/wyld-sour-apple-10mg-x-10pk-100mg"
+  },
+  {
+    "name": "Incredibles | Watermelon Smash | 1 Piece | 100mg",
+    "brand": "Incredibles",
+    "img": "https://images.dutchie.com/39450329e26eba87c2ff89f366006a94?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$11.25",
+    "thc": "10.1%",
+    "strain": "Hybrid",
+    "category": "Specials",
+    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/incredibles-watermelon-smash-1-piece-100mg",
+    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/incredibles-watermelon-smash-1-piece-100mg"
+  },
+  {
+    "name": "Good Tide  |  Guava  |  100mg",
+    "brand": "Good Tide",
+    "img": "https://images.dutchie.com/8aeae46065d413040e7fc82d4aa15de9?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$21.00",
+    "thc": "10.1%",
+    "strain": "Sativa",
+    "category": "Specials",
+    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/good-tide-guava-100mg",
+    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/good-tide-guava-100mg"
   },
   {
     "name": "&Shine | Tropic Thunder | 2g | Disposable",
