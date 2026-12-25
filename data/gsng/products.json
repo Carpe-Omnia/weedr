@@ -24,6 +24,18 @@
     "url": "https://gsngdispensary.com/shop/allday/allday-rose-pop-2pk-pre-roll-1g"
   },
   {
+    "name": "Allday | Rose Pop | 5pk | Pre-Roll 2.5g",
+    "brand": "Allday",
+    "img": "https://dispense-images.imgix.net/8a741c3f16ed7324edf37d1d1312b5ee.png?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$12.00",
+    "was": "$30.00",
+    "deal": "60% off",
+    "thc": "THCa 26.56%",
+    "strain": "Sativa",
+    "category": "On The Go",
+    "url": "https://gsngdispensary.com/shop/allday/allday-rose-pop-5pk-pre-roll-25g"
+  },
+  {
     "name": "Strike | Watermelon Z | 510 Cartridge | 1g",
     "brand": "Strike",
     "img": "https://dispense-images.imgix.net/e2075dbd8d4324f9_3438893b-8a4e-4ce8-9e2d-d9807346f57b?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
@@ -156,15 +168,15 @@
     "url": "https://gsngdispensary.com/shop/grassroots/grassroots-lemon-cherry-gelato-diamond-infused-preroll-1g"
   },
   {
-    "name": "Allday | Total Eclipse | 2pk | Pre-Roll | 1g",
+    "name": "Allday | Total Eclipse | 5pk | Pre-Roll 2.5g",
     "brand": "Allday",
-    "img": "https://dispense-images.imgix.net/ea64e50131f6f72d33590254c4f9afea_product_images_d0b1c364-dd3f-4b08-87ae-24bfd5541f2b_470c20b1-760d-465a-b701-3b0baa7eaba3_original.png?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$6.00",
-    "was": "$15.00",
+    "img": "https://dispense-images.imgix.net/8a741c3f16ed7324edf37d1d1312b5ee.png?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$12.00",
+    "was": "$30.00",
     "deal": "60% off",
-    "thc": "THCa 29.70%",
+    "thc": "THCa 33.40%",
     "strain": "Sativa",
     "category": "On The Go",
-    "url": "https://gsngdispensary.com/shop/allday/allday-total-eclipse-2pk-pre-roll-1g"
+    "url": "https://gsngdispensary.com/shop/allday/allday-total-eclipse-5pk-pre-roll-25g"
   }
 ]
