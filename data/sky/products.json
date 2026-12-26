@@ -494,19 +494,6 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/rove-sherbet-h-vape-cartridge-1g"
   },
   {
-    "name": "Rove | Skywalker (I) Vape Cartridge | 1g",
-    "brand": "Rove",
-    "img": "https://images.dutchie.com/7da7d56e98b905bd39c1500b688826dc?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$60.00",
-    "was": null,
-    "deal": null,
-    "thc": "86.9%",
-    "strain": "Indica",
-    "category": "Specials",
-    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Frove-skywalker-i-vape-cartridge-1g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/rove-skywalker-i-vape-cartridge-1g"
-  },
-  {
     "name": "Rove | Waui (S) Vape Cartridge | 1g",
     "brand": "Rove",
     "img": "https://images.dutchie.com/64e2576cdb5847edb799bfce48dbd343?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -648,5 +635,18 @@
     "category": "Specials",
     "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Ftimeless-chad-keith-battery-flip-case-combo-5g",
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/timeless-chad-keith-battery-flip-case-combo-5g"
+  },
+  {
+    "name": "Timeless | Kevin Lyons Battery + Flip Case Combo | .5g",
+    "brand": "Timeless",
+    "img": "https://images.dutchie.com/1743dd84147f37af3ceab1c5152bf80a?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$30.00",
+    "was": null,
+    "deal": null,
+    "thc": null,
+    "strain": null,
+    "category": "Specials",
+    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Ftimeless-kevin-lyons-battery-flip-case-combo-5g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/timeless-kevin-lyons-battery-flip-case-combo-5g"
   }
 ]
