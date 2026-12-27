@@ -11,28 +11,6 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/onyx-jelly-donutz-live-resin-hte-1g-vc"
   },
   {
-    "name": "Fernway | Mochi (Live) | 1g AIO",
-    "brand": "Fernway",
-    "img": "https://images.dutchie.com/4c4221902dd158393001f30dd47e1dc1?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=104&w=104",
-    "price": "$45.50",
-    "thc": "80.46%",
-    "strain": "Sativa",
-    "category": "New Arrivals",
-    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Ffernway-mochi-live-1g-aio",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/fernway-mochi-live-1g-aio"
-  },
-  {
-    "name": "Noble Valley | Wingsuit #3 | 7g",
-    "brand": "Noble Valley Harvest Company",
-    "img": "https://images.dutchie.com/9bced8fc8596c83bdc708864de6186c8?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=104&w=104",
-    "price": "$52.00",
-    "thc": "29.17%",
-    "strain": "Hybrid",
-    "category": "New Arrivals",
-    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fnoble-valley-wingsuit-3-7g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/noble-valley-wingsuit-3-7g"
-  },
-  {
     "name": "Noble Valley | JOMO #19 | 7g",
     "brand": "Noble Valley Harvest Company",
     "img": "https://images.dutchie.com/a98956ae7372c2bad5a3bbed68b229e7?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=104&w=104",
@@ -55,17 +33,6 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/my-dad-s-stash-tangiland-3-5g"
   },
   {
-    "name": "Gillie's Galaxy | Joint Custody | 3.5g",
-    "brand": "Harvest Moon Farms",
-    "img": "https://images.dutchie.com/dd2f6b237bc3ea3069db9666d1f35362?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$35.75",
-    "thc": "27.24%",
-    "strain": "Hybrid",
-    "category": "Staff Picks",
-    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fgillie-s-galaxy-joint-custody-3-5g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/gillie-s-galaxy-joint-custody-3-5g"
-  },
-  {
     "name": "Lost Farm | Juicy Peach  x GSC Sherbet | Live Resin | 10pk | 100mg",
     "brand": "Lost Farm",
     "img": "https://images.dutchie.com/7ca908b9698171672e100e6e171d2705?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -75,6 +42,17 @@
     "category": "Staff Picks",
     "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Flost-farm-juicy-peach-x-gsc-sherbet-live-resin-10pk-100mg",
     "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/lost-farm-juicy-peach-x-gsc-sherbet-live-resin-10pk-100mg"
+  },
+  {
+    "name": "Gillie's Galaxy | Joint Custody | 3.5g",
+    "brand": "Harvest Moon Farms",
+    "img": "https://images.dutchie.com/dd2f6b237bc3ea3069db9666d1f35362?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$35.75",
+    "thc": "27.24%",
+    "strain": "Hybrid",
+    "category": "Staff Picks",
+    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fgillie-s-galaxy-joint-custody-3-5g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/gillie-s-galaxy-joint-custody-3-5g"
   },
   {
     "name": "Lost Farm | Strawberry Lemonade x Hazy Cookies | Live Resin | 10pk | 100mg",
