@@ -36,18 +36,6 @@
     "url": "https://jerseymeds.com/shop/growfather/growfather-tropical-passionfruit-infused-pre-roll-1g"
   },
   {
-    "name": "Pete's Farmstand | Sammy Suplex | Smalls | 7g",
-    "brand": "Pete's Farmstand",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_0bb2452b-7003-4acf-999c-8a91c45f739b.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$30.00",
-    "was": "$50.00",
-    "deal": "40% off",
-    "thc": "23.15%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/petes-farmstand/petes-farmstand-sammy-suplex-smalls-7g"
-  },
-  {
     "name": "Select | Briq Live Resin | OG Kush | Disposable | 1g",
     "brand": "Select",
     "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_0f12c644-edac-4361-8640-b359e3cc93d5.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
@@ -84,16 +72,16 @@
     "url": "https://jerseymeds.com/shop/allday/allday-orange-cannoli-5pk-pre-roll-25g"
   },
   {
-    "name": "Good Green | Gazzurple | Mixed Buds | 3.5g",
-    "brand": "Good Green",
-    "img": "https://dispense-images.imgix.net/4f4ebfd33468644a3134ee5716821c5e.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$18.00",
-    "was": "$30.00",
+    "name": "Pete's Farmstand | Sammy Suplex | Smalls | 7g",
+    "brand": "Pete's Farmstand",
+    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_0bb2452b-7003-4acf-999c-8a91c45f739b.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$30.00",
+    "was": "$50.00",
     "deal": "40% off",
-    "thc": "25.57%",
-    "strain": "Sativa",
+    "thc": "23.15%",
+    "strain": "Hybrid",
     "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/good-green/good-green-gazzurple-mixed-buds-35g"
+    "url": "https://jerseymeds.com/shop/petes-farmstand/petes-farmstand-sammy-suplex-smalls-7g"
   },
   {
     "name": "Avexia Klik | B52 Bomber | RSO | 1g",
@@ -108,18 +96,6 @@
     "url": "https://jerseymeds.com/shop/avexia/avexia-klik-b52-bomber-rso-1g"
   },
   {
-    "name": "Dan Trocki Farms | Tartz | Pre-Ground | 14g",
-    "brand": "Dan Trocki Farms",
-    "img": "https://dispense-images.imgix.net/0cec82603c3c712b5f7703aa34cb7d1b.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$60.00",
-    "was": "$100.00",
-    "deal": "40% off",
-    "thc": "26.55%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/dan-trocki-farms/dan-trocki-farms-tartz-pre-ground-14g"
-  },
-  {
     "name": "Kynd | A1 | Flower | 7g",
     "brand": "Kynd",
     "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_a4373c90-c278-4665-930f-f2e9dd80ab79.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
@@ -130,6 +106,18 @@
     "strain": "Hybrid",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/kynd/kynd-a1-flower-7g"
+  },
+  {
+    "name": "Dan Trocki Farms | Tartz | Pre-Ground | 14g",
+    "brand": "Dan Trocki Farms",
+    "img": "https://dispense-images.imgix.net/0cec82603c3c712b5f7703aa34cb7d1b.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$60.00",
+    "was": "$100.00",
+    "deal": "40% off",
+    "thc": "26.55%",
+    "strain": "Hybrid",
+    "category": "Best Deals",
+    "url": "https://jerseymeds.com/shop/dan-trocki-farms/dan-trocki-farms-tartz-pre-ground-14g"
   },
   {
     "name": "DIME | Grape Limeade | Live Reserve | Disposable | 1g",
@@ -156,16 +144,16 @@
     "url": "https://jerseymeds.com/shop/good-green/good-green-cereal-milk-mixed-buds-35g"
   },
   {
-    "name": "Good Green | Strawberry Guava | Mixed Buds | 3.5g",
+    "name": "Good Green | Gazzurple | Mixed Buds | 3.5g",
     "brand": "Good Green",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_df054766-5004-483f-8884-6213f93e2158.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "img": "https://dispense-images.imgix.net/4f4ebfd33468644a3134ee5716821c5e.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
     "price": "$18.00",
     "was": "$30.00",
     "deal": "40% off",
-    "thc": "27.07%",
-    "strain": "Indica",
+    "thc": "25.57%",
+    "strain": "Sativa",
     "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/good-green/good-green-strawberry-guava-mixed-buds-35g"
+    "url": "https://jerseymeds.com/shop/good-green/good-green-gazzurple-mixed-buds-35g"
   },
   {
     "name": "Pete's Farmstand | Crescendo | Smalls | 7g",
@@ -216,16 +204,16 @@
     "url": "https://jerseymeds.com/shop/dime/dime-blackberry-og-disposable-2g"
   },
   {
-    "name": "Shnicks Shnacks | Cookie Dough | Flower | 3.5g",
-    "brand": "Shnicks Shnacks",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_74c640dc-1fff-4a10-a80b-76d185c7579f.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$36.00",
-    "was": "$60.00",
+    "name": "Good Green | Strawberry Guava | Mixed Buds | 3.5g",
+    "brand": "Good Green",
+    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_df054766-5004-483f-8884-6213f93e2158.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$18.00",
+    "was": "$30.00",
     "deal": "40% off",
-    "thc": "26.35%",
-    "strain": "Hybrid",
+    "thc": "27.07%",
+    "strain": "Indica",
     "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/shnicks-shnacks/shnicks-shnacks-cookie-dough-flower-35g"
+    "url": "https://jerseymeds.com/shop/good-green/good-green-strawberry-guava-mixed-buds-35g"
   },
   {
     "name": "Green Lightning | Yellow Subaru | 5pk Pre Roll | 2.5g",
@@ -238,6 +226,18 @@
     "strain": "Sativa",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/green-lightning/green-lightning-yellow-subaru-5pk-pre-roll-25g"
+  },
+  {
+    "name": "Shnicks Shnacks | Cookie Dough | Flower | 3.5g",
+    "brand": "Shnicks Shnacks",
+    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_74c640dc-1fff-4a10-a80b-76d185c7579f.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$36.00",
+    "was": "$60.00",
+    "deal": "40% off",
+    "thc": "26.35%",
+    "strain": "Hybrid",
+    "category": "Best Deals",
+    "url": "https://jerseymeds.com/shop/shnicks-shnacks/shnicks-shnacks-cookie-dough-flower-35g"
   },
   {
     "name": "LoudStash | Hella Jelly | Disposable | 2g",
@@ -336,6 +336,18 @@
     "url": "https://jerseymeds.com/shop/escape-artists/ea-relief-cream-cedar-and-black-pepper-800mg"
   },
   {
+    "name": "Clade9 | Pine Tar | Flower | 7g",
+    "brand": "Clade9",
+    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_ab55cb2b-f534-4fdd-be77-a61d223dd8ef.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$63.00",
+    "was": "$105.00",
+    "deal": "40% off",
+    "thc": "30.51%",
+    "strain": "Indica Hybrid",
+    "category": "Best Deals",
+    "url": "https://jerseymeds.com/shop/clade9/clade9-pine-tar-whole-flower-7g"
+  },
+  {
     "name": "Joy Stick | Tactical Tangie | Vape Cartridge | 1g",
     "brand": "Joy Stick",
     "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_230f2d57-e3d2-49e9-b614-39c976052739.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
@@ -384,18 +396,6 @@
     "url": "https://jerseymeds.com/shop/hidden-gems/hidden-gems-blue-xxx-flower-35g"
   },
   {
-    "name": "FIND | Frosted Hourglass | Mixed Buds | 3.5g",
-    "brand": "FIND",
-    "img": "https://dispense-images.imgix.net/2a9d9b17a699cefd_1e43a152-f84f-4022-a2c6-0c66c86e9e70_729df450-39fd-4f24-a6a9-7d1c278b7f10_null_30-11-24-17-37-06?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$24.00",
-    "was": "$40.00",
-    "deal": "40% off",
-    "thc": "22.36%",
-    "strain": "Indica",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/find/find-frosted-hourglass-mixed-buds-35g"
-  },
-  {
     "name": "ORIA | Pink Pineapple Yuzu | Live Rosin | 10pk | 100mg",
     "brand": "ORIA",
     "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_d2213c32-d28c-4a0d-9771-793162bd83d9.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
@@ -406,6 +406,18 @@
     "strain": "Indica",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/oria/oria-pink-pineapple-yuzu-live-rosin-10pk-100mg"
+  },
+  {
+    "name": "FIND | Frosted Hourglass | Mixed Buds | 3.5g",
+    "brand": "FIND",
+    "img": "https://dispense-images.imgix.net/2a9d9b17a699cefd_1e43a152-f84f-4022-a2c6-0c66c86e9e70_729df450-39fd-4f24-a6a9-7d1c278b7f10_null_30-11-24-17-37-06?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$24.00",
+    "was": "$40.00",
+    "deal": "40% off",
+    "thc": "22.36%",
+    "strain": "Indica",
+    "category": "Best Deals",
+    "url": "https://jerseymeds.com/shop/find/find-frosted-hourglass-mixed-buds-35g"
   },
   {
     "name": "FIND | Ridgelion | Mixed Buds | 3.5g",
@@ -444,18 +456,6 @@
     "url": "https://jerseymeds.com/shop/hillview/hillview-tricho-jordan-5pk-pre-roll-25g"
   },
   {
-    "name": "Strike | Orange Dreamsicle | Vape Cartridge | 1g",
-    "brand": "Strike",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_6b41d505-729e-4c99-98dd-ec8d1b89b5d2.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$21.00",
-    "was": "$35.00",
-    "deal": "40% off",
-    "thc": "89.40%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/strike/strike-orange-dreamsicle-vape-cartridge-1g"
-  },
-  {
     "name": "Later Days | Blood Orange | Disposable | 2g",
     "brand": "Later Days",
     "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_6763a458-ccc6-495f-bcf6-60f5af08c29e.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
@@ -466,18 +466,6 @@
     "strain": "Hybrid",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/later-days/later-days-blood-orange-disposable-2g"
-  },
-  {
-    "name": "FIND | Pineapple 99 | Mixed Buds | 28g",
-    "brand": "FIND",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_ea63778f-0cb0-4be4-af4f-56d75b7ce2ac.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$120.00",
-    "was": "$200.00",
-    "deal": "40% off",
-    "thc": "22.37%",
-    "strain": "Indica",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/find/find-pineapple-99-mixed-buds-28g"
   },
   {
     "name": "Dr. Zodiak's | Snowballz | Lionheart | 2g",
@@ -574,6 +562,18 @@
     "strain": "Sativa Hybrid",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/ev-cultivation/ev-lemon-pie-whole-flower-35g"
+  },
+  {
+    "name": "FIND | Pineapple 99 | Mixed Buds | 28g",
+    "brand": "FIND",
+    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_ea63778f-0cb0-4be4-af4f-56d75b7ce2ac.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$120.00",
+    "was": "$200.00",
+    "deal": "40% off",
+    "thc": "22.37%",
+    "strain": "Indica",
+    "category": "Best Deals",
+    "url": "https://jerseymeds.com/shop/find/find-pineapple-99-mixed-buds-28g"
   },
   {
     "name": "Feelz | Triple Gumbo | Small | 7g",
@@ -708,18 +708,6 @@
     "url": "https://jerseymeds.com/shop/feelz/feelz-triple-gumbo-flower-14g"
   },
   {
-    "name": "Hight | Lemon Fresh | 5pk Pre Roll | 2.5g",
-    "brand": "Hight",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_3fe71b62-088d-4639-a90f-4b794dab75c8.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$24.00",
-    "was": "$40.00",
-    "deal": "40% off",
-    "thc": "27.63%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/hight/hight-lemon-fresh-5pk-pre-roll-25g"
-  },
-  {
     "name": "Rythm | Garlic Drip | Popcorn Buds | 7g",
     "brand": "Rythm",
     "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_7f371df2-7043-4d2a-a95d-be0f4d2e135b.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
@@ -730,6 +718,18 @@
     "strain": "Indica",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/rythm/rythm-garlic-drip-popcorn-buds-7g"
+  },
+  {
+    "name": "Hight | Lemon Fresh | 5pk Pre Roll | 2.5g",
+    "brand": "Hight",
+    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_3fe71b62-088d-4639-a90f-4b794dab75c8.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$24.00",
+    "was": "$40.00",
+    "deal": "40% off",
+    "thc": "27.63%",
+    "strain": "Sativa",
+    "category": "Best Deals",
+    "url": "https://jerseymeds.com/shop/hight/hight-lemon-fresh-5pk-pre-roll-25g"
   },
   {
     "name": "Grow Sciences | Dante | Flower | 3.5g",
@@ -756,6 +756,18 @@
     "url": "https://jerseymeds.com/shop/zzzonked/zzzonked-pineapple-dream-sleepy-gummies-20-pk-100mg"
   },
   {
+    "name": "Strike | Orange Dreamsicle | Vape Cartridge | 1g",
+    "brand": "Strike",
+    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_6b41d505-729e-4c99-98dd-ec8d1b89b5d2.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$21.00",
+    "was": "$35.00",
+    "deal": "40% off",
+    "thc": "89.40%",
+    "strain": "Hybrid",
+    "category": "Best Deals",
+    "url": "https://jerseymeds.com/shop/strike/strike-orange-dreamsicle-vape-cartridge-1g"
+  },
+  {
     "name": "Hillview | GMO Rootbeer | 5pk Pre Roll | 2.5g",
     "brand": "Hillview",
     "img": "https://dispense-images.imgix.net/8d60011c1008645b_049c1a47-7af4-4bbd-8884-3ebf4a56344c.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
@@ -766,30 +778,6 @@
     "strain": "Hybrid",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/hillview/hillview-gmo-rootbeer-5pk-pre-roll-25g-1"
-  },
-  {
-    "name": "Luckys | LA Confidential | Vape Cart | 1g",
-    "brand": "Luckys",
-    "img": "https://dispense-images.imgix.net/0170a0cf279174614381c286d8712e97.png?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$36.00",
-    "was": "$60.00",
-    "deal": "40% off",
-    "thc": "87.10%",
-    "strain": "Indica",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/luckys/luckys-la-confidential-vape-cart-1g"
-  },
-  {
-    "name": "Feelz | Sour Blackberry | Flower | 4g",
-    "brand": "Feelz",
-    "img": "https://dispense-images.imgix.net/cfe5f6a8f1d10470_FEELZ_Storefront_No-Nugz-Render-View-4cdd107a-1c62-4dea-8252-f7d05030dbbe.png?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$30.00",
-    "was": "$50.00",
-    "deal": "40% off",
-    "thc": "25.47%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/feelz/feelz-sour-blackberry-whole-flower-4g"
   },
   {
     "name": "Camino Sours | Orchard Peach 'Balance' 1:1 | Gummies | 10 pk | 100mg",
@@ -804,28 +792,16 @@
     "url": "https://jerseymeds.com/shop/camino/camino-sours-orchard-peach-balance-1-1-gummies-20-pk-100mg"
   },
   {
-    "name": "Growfather | Maui Waui Tropical Passionfruit | Cryo Liquid Diamond | Disposable | 1g",
-    "brand": "Growfather",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_f430f76a-9ae2-4686-be1a-1cdac202a6fe.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$39.00",
-    "was": "$65.00",
+    "name": "Luckys | LA Confidential | Vape Cart | 1g",
+    "brand": "Luckys",
+    "img": "https://dispense-images.imgix.net/0170a0cf279174614381c286d8712e97.png?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$36.00",
+    "was": "$60.00",
     "deal": "40% off",
-    "thc": "92.54%",
-    "strain": "Sativa",
+    "thc": "87.10%",
+    "strain": "Indica",
     "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/growfather/growfather-maui-waui-tropical-passionfruit-cryo-liquid-diamond-disposable-1g"
-  },
-  {
-    "name": "Elyon | Mystery | Pre-Roll | 1.25g",
-    "brand": "Elyon",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_fe35e82f-1d7b-49db-bffb-4dbe143dde53.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$7.00",
-    "was": "$14.00",
-    "deal": "50% off",
-    "thc": "27.08%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/elyon/elyon-mystery-pre-roll-125g"
+    "url": "https://jerseymeds.com/shop/luckys/luckys-la-confidential-vape-cart-1g"
   },
   {
     "name": "Strike | Grape Goji OG | Vape Cartridge | 1g",
@@ -862,6 +838,18 @@
     "strain": "Hybrid",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/essence/essence-yum-yum-flower-35g"
+  },
+  {
+    "name": "Feelz | Sour Blackberry | Flower | 4g",
+    "brand": "Feelz",
+    "img": "https://dispense-images.imgix.net/cfe5f6a8f1d10470_FEELZ_Storefront_No-Nugz-Render-View-4cdd107a-1c62-4dea-8252-f7d05030dbbe.png?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$30.00",
+    "was": "$50.00",
+    "deal": "40% off",
+    "thc": "25.47%",
+    "strain": "Sativa",
+    "category": "Best Deals",
+    "url": "https://jerseymeds.com/shop/feelz/feelz-sour-blackberry-whole-flower-4g"
   },
   {
     "name": "HashtagOG x Kusala Care | OMG Burger | Live Rosin | Disposable Vape | .5g",
@@ -912,16 +900,16 @@
     "url": "https://jerseymeds.com/shop/green-lightning/green-lightning-yellow-subaru-pre-roll-1g"
   },
   {
-    "name": "Camino | Freshly Squeezed \"Recover\" 2:1 CBG:THC | 20pk | 100mg",
-    "brand": "Camino",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_55ec8781-7e17-4bdf-8750-9ed32b7185dd.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$15.60",
-    "was": "$26.00",
-    "deal": "40% off",
-    "thc": "0.13%",
-    "strain": "Hybrid",
+    "name": "Elyon | Mystery | Pre-Roll | 1.25g",
+    "brand": "Elyon",
+    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_fe35e82f-1d7b-49db-bffb-4dbe143dde53.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$7.00",
+    "was": "$14.00",
+    "deal": "50% off",
+    "thc": "27.08%",
+    "strain": "Sativa",
     "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/camino/camino-freshly-squeezed-recover-2-1-cbg-thc-20pk-100mg"
+    "url": "https://jerseymeds.com/shop/elyon/elyon-mystery-pre-roll-125g"
   },
   {
     "name": "Essence | Animal Fuel | Flower | 3.5g",
@@ -960,747 +948,15 @@
     "url": "https://jerseymeds.com/shop/dr-zodiaks-moonrocks/dr-zodiaks-moonrocks-pinkies-infused-pre-roll-14g"
   },
   {
-    "name": "Hillview | Ice Cream | Flower | 3.5g",
-    "brand": "Hillview",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_1d0e9714-efeb-479c-9593-74355f5bc171.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$36.00",
-    "was": "$60.00",
+    "name": "Camino | Freshly Squeezed \"Recover\" 2:1 CBG:THC | 20pk | 100mg",
+    "brand": "Camino",
+    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_55ec8781-7e17-4bdf-8750-9ed32b7185dd.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$15.60",
+    "was": "$26.00",
     "deal": "40% off",
-    "thc": "29.24%",
+    "thc": "0.13%",
     "strain": "Hybrid",
     "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/hillview/hillview-ice-cream-flower-35g"
-  },
-  {
-    "name": "Fernway | Glass Slipper | Live | Traveler | 1g",
-    "brand": "Fernway",
-    "img": "https://dispense-images.imgix.net/d6f34265c54c53c4a3adc267c7297da2_product_images_7f17a8b3-d88b-4257-b8f1-4cfc9bf82a15_791d897e-082f-4630-8c6e-1637b118f547_original.png?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$48.00",
-    "was": "$80.00",
-    "deal": "40% off",
-    "thc": "78.30%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/fernway/fernway-glass-slipper-live-traveler-1g"
-  },
-  {
-    "name": "FIND | Pineapple 99 | Mixed Buds | 3.5g",
-    "brand": "FIND",
-    "img": "https://dispense-images.imgix.net/2a9d9b17a699cefd_1e43a152-f84f-4022-a2c6-0c66c86e9e70_729df450-39fd-4f24-a6a9-7d1c278b7f10_null_30-11-24-17-37-06?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$24.00",
-    "was": "$40.00",
-    "deal": "40% off",
-    "thc": "22.37%",
-    "strain": "Indica",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/find/find-pineapple-99-mixed-buds-35g"
-  },
-  {
-    "name": "Hillview | Super Runtz | 5pk Pre Roll | 2.5g",
-    "brand": "Hillview",
-    "img": "https://dispense-images.imgix.net/8d60011c1008645b_049c1a47-7af4-4bbd-8884-3ebf4a56344c.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$27.00",
-    "was": "$45.00",
-    "deal": "40% off",
-    "thc": "26.54%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/hillview/hillview-super-runtz-5pk-pre-roll-25g"
-  },
-  {
-    "name": "Avexia Klik | Moon Boots | RSO | 1g",
-    "brand": "Avexia",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_1996839d-39f1-4ded-abc9-585626086c75.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$24.00",
-    "was": "$40.00",
-    "deal": "40% off",
-    "thc": "80.29%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/avexia/avexia-klik-moon-boots-rso-1g"
-  },
-  {
-    "name": "Allday | Limesicle | 2pk Pre Roll | 1g",
-    "brand": "Allday",
-    "img": "https://dispense-images.imgix.net/ef09d159a732f3500701dd184cb2396b.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$9.00",
-    "was": "$15.00",
-    "deal": "40% off",
-    "thc": "28.06%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/allday/allday-limesicle-2pk-pre-roll-1g"
-  },
-  {
-    "name": "Bango Bites | Strawberry Fields | 10 Pack | 100mg",
-    "brand": "Bango Bites",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_d0c40d51-a2d1-4072-aa1c-0774f355cac9.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$14.40",
-    "was": "$24.00",
-    "deal": "40% off",
-    "thc": "9.47%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/bango-bites/bango-bites-strawberry-fields-10-pack-100mg"
-  },
-  {
-    "name": "Extra Savvy | White Widow | Vape Cartridge | 2g",
-    "brand": "Extra Savvy",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_921a0d6a-eb51-4ce9-887c-131d896206fb.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$54.00",
-    "was": "$90.00",
-    "deal": "40% off",
-    "thc": "81%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/extra-savvy/extra-savvy-white-widow-vape-cartridge-2g"
-  },
-  {
-    "name": "Bud's | Georgia Pie | Preground Flower | 28g",
-    "brand": "Bud's",
-    "img": "https://dispense-images.imgix.net/674f4e1900fbfe8102fe5834c0e5674f.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$80.00",
-    "was": "$160.00",
-    "deal": "50% off",
-    "thc": "22.54%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/buds/buds-georgia-pie-preground-flower-28g"
-  },
-  {
-    "name": "Growfather | Strawberry Shortcake | Moonrock Infused Pre Roll | 1g",
-    "brand": "Growfather",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_6d0acb55-94c5-4ed5-b110-48c95ecedce8.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$10.00",
-    "was": "$20.00",
-    "deal": "50% off",
-    "thc": "39.36%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/growfather/growfather-strawberry-shortcake-moonrock-infused-pre-roll-1g"
-  },
-  {
-    "name": "DIME | Guavalicious | Disposable | 2g",
-    "brand": "DIME",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_e70d62b1-a4a3-4b7d-a4a8-ca0bc7350b16.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$60.00",
-    "was": "$100.00",
-    "deal": "40% off",
-    "thc": "85.02%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/dime/dime-guavalicious-disposable-2g"
-  },
-  {
-    "name": "Goodies by Niche | Create | 5pk Pre-Rolls | 2.5g",
-    "brand": "Goodies by Niche",
-    "img": "https://dispense-images.imgix.net/bd454146eafbb3da3d081f677c33afa0.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$30.00",
-    "was": "$50.00",
-    "deal": "40% off",
-    "thc": "28.65%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/goodies-by-niche/goodies-create-5pk-pre-rolls-5g"
-  },
-  {
-    "name": "Hight | Mind Melter | 5pk Pre Roll | 2.5g",
-    "brand": "Hight",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_3fe71b62-088d-4639-a90f-4b794dab75c8.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$24.00",
-    "was": "$40.00",
-    "deal": "40% off",
-    "thc": "28.01%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/hight/hight-mind-melter-5pk-pre-roll-25g"
-  },
-  {
-    "name": "Rythm | Granny Candy | Whole Flower | 3.5g",
-    "brand": "Rythm",
-    "img": "https://dispense-images.imgix.net/69af78309d25b0c4f7e88e4ac6ddfd31.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$30.00",
-    "was": "$50.00",
-    "deal": "40% off",
-    "thc": "24.82%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/rythm/rythm-granny-candy-whole-flower-35g"
-  },
-  {
-    "name": "Feelz | Peanut Butter Breath | Flower | 4g",
-    "brand": "Feelz",
-    "img": "https://dispense-images.imgix.net/cfe5f6a8f1d10470_FEELZ_Storefront_No-Nugz-Render-View-4cdd107a-1c62-4dea-8252-f7d05030dbbe.png?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$30.00",
-    "was": "$50.00",
-    "deal": "40% off",
-    "thc": "29.44%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/feelz/feelz-peanut-butter-breath-whole-flower-4g"
-  },
-  {
-    "name": "Lost Farm | Juicy Peach X Cookies N Chem | Live Resin | 10pk | 100mg",
-    "brand": "Lost Farm",
-    "img": "https://dispense-images.imgix.net/4a728d78d4b6d5e492b0478e8b011474.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$18.00",
-    "was": "$30.00",
-    "deal": "40% off",
-    "thc": "9.90%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/lost-farm/lost-farm-juicy-peach-x-cookies-n-chem-live-resin-10-pk-100mg"
-  },
-  {
-    "name": "Essence | Guava Casquitos | Flower | 3.5g",
-    "brand": "Verano",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_0c0933bd-94aa-4f4d-b6ac-148b4a2e9217.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$30.00",
-    "was": "$50.00",
-    "deal": "40% off",
-    "thc": "25.40%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/verano/verano-guava-casquitos-essence-flower-35g"
-  },
-  {
-    "name": "Rythm | Animal Face x Animal Scout | Solventless Live Rosin | 2g",
-    "brand": "Rythm",
-    "img": "https://dispense-images.imgix.net/e11d8982b1c340de582c127f774da882.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$108.00",
-    "was": "$180.00",
-    "deal": "40% off",
-    "thc": "73.38%",
-    "strain": "Indica",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/rythm/rythm-animal-face-x-animal-scout-solventless-live-rosin-2g"
-  },
-  {
-    "name": "Jay's | Purple Starfruit | 2pk Pre Roll | 1g",
-    "brand": "Jay's",
-    "img": "https://dispense-images.imgix.net/8e5eb3f7bdb2500943e9f3cf2731a4a5.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$5.00",
-    "was": "$10.00",
-    "deal": "50% off",
-    "thc": "23.66%",
-    "strain": "Indica",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/jays/jays-purple-starfruit-2pk-pre-roll-1g"
-  },
-  {
-    "name": "Clade9 | G13 | Flower | 7g",
-    "brand": "Clade9",
-    "img": "https://dispense-images.imgix.net/d17438a40346a20219865f9e7caf2cf9.png?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$63.00",
-    "was": "$105.00",
-    "deal": "40% off",
-    "thc": "THCa 29.06%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/clade9/clade9-g13-whole-flower-7g"
-  },
-  {
-    "name": "Goodies by Niche | Social | 5pk Pre-Rolls | 2.5g",
-    "brand": "Goodies by Niche",
-    "img": "https://dispense-images.imgix.net/c16ef55876e3c1869a5149d6e3c06d9f.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$30.00",
-    "was": "$50.00",
-    "deal": "40% off",
-    "thc": "27.50%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/goodies-by-niche/goodies-social-5pk-pre-rolls-25g"
-  },
-  {
-    "name": "Magic Melon | Live Resin Diamond | Ready to Use | 1g",
-    "brand": "Rove",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_3e13d116-e661-4032-97c3-03690f33e5bf.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$57.00",
-    "was": "$95.00",
-    "deal": "40% off",
-    "thc": "91.96%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/rove/magic-melon-live-resin-diamond-ready-to-use-1g"
-  },
-  {
-    "name": "Dogwalkers | GMO Big Dogs | Infused (Sit) Pre-Rolls | 1g",
-    "brand": "Dogwalker",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_7e93335f-29d6-4969-9907-ee24fd8daf2c.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$18.00",
-    "was": "$30.00",
-    "deal": "40% off",
-    "thc": "42.52%",
-    "strain": "Indica Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/dogwalker/dogwalkers-gmo-big-dogs-infused-sit-pre-rolls-1g"
-  },
-  {
-    "name": "OGeez | Peg's Summer Pink Lemonade RSO | Edibles | 100mg",
-    "brand": "OGeez",
-    "img": "https://dispense-images.imgix.net/cab191eae737f02f_1784223627865-635846537-PegsSativaRSO_product_1400x1400.png?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$19.20",
-    "was": "$32.00",
-    "deal": "40% off",
-    "thc": "10.87%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/ogeez/ogeez-pegs-summer-pink-lemonade-rso-edibles-100mg"
-  },
-  {
-    "name": "FIND | Fork Yeah | Mixed Buds | 3.5g",
-    "brand": "FIND",
-    "img": "https://dispense-images.imgix.net/2a9d9b17a699cefd_1e43a152-f84f-4022-a2c6-0c66c86e9e70_729df450-39fd-4f24-a6a9-7d1c278b7f10_null_30-11-24-17-37-06?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$24.00",
-    "was": "$40.00",
-    "deal": "40% off",
-    "thc": "24.41%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/find/find-fork-yeah-mixed-buds-35g"
-  },
-  {
-    "name": "Goodies | Candied Lemon | Infused Pre-Roll | 1g",
-    "brand": "Goodies",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_0d934864-0924-4427-bba5-b9c8677a9a32.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$15.00",
-    "was": "$25.00",
-    "deal": "40% off",
-    "thc": "40.29%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/goodies/goodies-candied-lemon-infused-pre-roll-1g"
-  },
-  {
-    "name": "Feelz | Triple Gumbo | Flower | 4g",
-    "brand": "Feelz",
-    "img": "https://dispense-images.imgix.net/cfe5f6a8f1d10470_FEELZ_Storefront_No-Nugz-Render-View-4cdd107a-1c62-4dea-8252-f7d05030dbbe.png?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$30.00",
-    "was": "$50.00",
-    "deal": "40% off",
-    "thc": "27.09%",
-    "strain": "Indica",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/feelz/feelz-triple-gumbo-whole-flower-4g"
-  },
-  {
-    "name": "Jay's | Purple Starfruit | 5pk Pre-Rolls | 2.5g",
-    "brand": "Jay's",
-    "img": "https://dispense-images.imgix.net/331a6b42d628acbb379e9c9d9dc97db3.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$19.00",
-    "was": "$38.00",
-    "deal": "50% off",
-    "thc": "23.66%",
-    "strain": "Indica",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/jays/lil-jays-purple-starfruit-5pk-pre-rolls-25g"
-  },
-  {
-    "name": "Select | GDP | Briq | 2g",
-    "brand": "Select",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_caddb5eb-1c9c-4a1f-bbfa-c8991bf63d9b.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$57.00",
-    "was": "$95.00",
-    "deal": "40% off",
-    "thc": "87.46%",
-    "strain": "Indica",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/select/select-gdp-briq-2g"
-  },
-  {
-    "name": "Pete's Farmstand | Gusherz | Pre Roll | 1g",
-    "brand": "Pete's Farmstand",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_8f92cb34-6219-46cb-806b-8e5eed258de1.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$8.40",
-    "was": "$14.00",
-    "deal": "40% off",
-    "thc": "19.58%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/petes-farmstand/petes-farmstand-gusherz-pre-roll-1g"
-  },
-  {
-    "name": "Avexia | Guava Casquitos | RSO Dablicator | 1g",
-    "brand": "Avexia",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_28a45123-6836-41cc-93d9-99f029d7fcff.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$24.00",
-    "was": "$40.00",
-    "deal": "40% off",
-    "thc": "77.50%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/avexia/avexia-guava-casquitos-rso-dablicator-1g"
-  },
-  {
-    "name": "Hight | Peach Crescendo | 5pk Pre Roll | 2.5g",
-    "brand": "Hight",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_3fe71b62-088d-4639-a90f-4b794dab75c8.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$24.00",
-    "was": "$40.00",
-    "deal": "40% off",
-    "thc": "30.13%",
-    "strain": "Indica",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/hight/hight-peach-crescendo-5pk-pre-roll-25g"
-  },
-  {
-    "name": "Rosin Tech Labs | Paradise Runtz | Hash Joint | 1g",
-    "brand": "Rosin Tech Labs",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_11fd9898-0c35-4a8f-b898-5156b4bed3e9.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$18.00",
-    "was": "$30.00",
-    "deal": "40% off",
-    "thc": "32.55%",
-    "strain": "Sativa Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/rosin-tech-labs/rosin-tech-labs-paradise-runtz-hash-joint-1g"
-  },
-  {
-    "name": "Elyon | Sativa Diva | Pre-Roll | 1.25g",
-    "brand": "Elyon",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_45fe4343-e5a0-4feb-8f4f-fbc3f5b8f829.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$9.60",
-    "was": "$16.00",
-    "deal": "40% off",
-    "thc": "25.55%",
-    "strain": "Sativa Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/elyon/elyon-sativa-diva-pre-roll-125g-1"
-  },
-  {
-    "name": "Luckys | GrandDaddy Purps | Vape Cart | 1g",
-    "brand": "Luckys",
-    "img": "https://dispense-images.imgix.net/9d213ccfaf7d94e873307387b873d673.png?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$36.00",
-    "was": "$60.00",
-    "deal": "40% off",
-    "thc": "87.76%",
-    "strain": "Indica",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/luckys/luckys-granddaddy-purps-vape-cart-1g"
-  },
-  {
-    "name": "Strike | Rainbow Belts | Vape Cart | 1g",
-    "brand": "Strike",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_6b41d505-729e-4c99-98dd-ec8d1b89b5d2.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$33.00",
-    "was": "$55.00",
-    "deal": "40% off",
-    "thc": "90.80%",
-    "strain": "Indica",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/strike/strike-rainbow-belts-vape-cart-1g"
-  },
-  {
-    "name": "Strike | Tropicana Cookies | Vape Cartridge | 1g",
-    "brand": "Strike",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_6b41d505-729e-4c99-98dd-ec8d1b89b5d2.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$33.00",
-    "was": "$55.00",
-    "deal": "40% off",
-    "thc": "88.37%",
-    "strain": "Sativa Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/strike/strike-tropicana-cookies-vape-cartridge-1g"
-  },
-  {
-    "name": "FIND | Half Moonana | Mixed Buds | 3.5g",
-    "brand": "FIND",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_79570e33-05bc-436c-806f-d2ca69cef3a5.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$24.00",
-    "was": "$40.00",
-    "deal": "40% off",
-    "thc": "23.08%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/find/find-half-moonana-mixed-buds-35g"
-  },
-  {
-    "name": "Savvy | Guap Jungle Juice | Edibles | 1pk | 50mg",
-    "brand": "Savvy",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_eca35037-ef4d-4fac-8c8e-2f3e10d941f8.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$7.20",
-    "was": "$12.00",
-    "deal": "40% off",
-    "thc": "0.48%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/savvy/savvy-guap-jungle-juice-edibles-1pk-50mg"
-  },
-  {
-    "name": "Short Lifts | Granddaddy Purple | Infused & Kief Coated | 5pk Pre Rolls | 2.5g",
-    "brand": "Short Lifts",
-    "img": "https://dispense-images.imgix.net/d87d7e17a97b2f4988aad1aa95034918.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$30.00",
-    "was": "$50.00",
-    "deal": "40% off",
-    "thc": "40.17%",
-    "strain": "Indica",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/short-lifts/swift-lifts-granddaddy-purple-infused-and-kief-coated-5-pk-pre-rolls-25g"
-  },
-  {
-    "name": "Dogwalkers | Cheddar Cheeze (Sit) | Pre-Roll | 1pk | 1g",
-    "brand": "Dogwalker",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_83385ff2-aeaf-4437-bb6a-443a28c06594.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$12.00",
-    "was": "$20.00",
-    "deal": "40% off",
-    "thc": "27.94%",
-    "strain": "Indica",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/dogwalker/dogwalkers-cheddar-cheeze-sit-pre-roll-1pk-1g"
-  },
-  {
-    "name": "Grow Sciences | Puddles | Flower | 3.5g",
-    "brand": "Grow Sciences",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_fd3572ee-3220-4e92-91c7-32549dc6295f.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$36.00",
-    "was": "$60.00",
-    "deal": "40% off",
-    "thc": "22.20%",
-    "strain": "Indica Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/grow-sciences/grow-sciences-puddles-flower-35g"
-  },
-  {
-    "name": "Grow Sciences | Tropical Cherry | Flower | 3.5g",
-    "brand": "Grow Sciences",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_fd3572ee-3220-4e92-91c7-32549dc6295f.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$36.00",
-    "was": "$60.00",
-    "deal": "40% off",
-    "thc": "25.80%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/grow-sciences/grow-sciences-tropical-cherry-flower-35g"
-  },
-  {
-    "name": "Luckys | Pineapple Express | Vape Cart | 1g",
-    "brand": "Luckys",
-    "img": "https://dispense-images.imgix.net/041444e70b831110_5ec3b003-022d-4c42-a766-9d2d34397f87.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$36.00",
-    "was": "$60.00",
-    "deal": "40% off",
-    "thc": "86.89%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/luckys/luckys-pineapple-express-vape-cart-1g"
-  },
-  {
-    "name": "Hillview | GMO Rootbeer | Flower | 3.5g",
-    "brand": "Hillview",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_1d0e9714-efeb-479c-9593-74355f5bc171.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$36.00",
-    "was": "$60.00",
-    "deal": "40% off",
-    "thc": "THCa 31.69%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/hillview/hillview-gmo-rootbeer-flower-35g"
-  },
-  {
-    "name": "Loudstash | Cap Junky | Flower | 3.5g",
-    "brand": "LoudStash",
-    "img": "https://dispense-images.imgix.net/0a8b62beb01fda22d03a7d8eb011ec2c.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$30.00",
-    "was": "$50.00",
-    "deal": "40% off",
-    "thc": "30.26%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/loudstash/loudstash-cap-junky-flower-35g"
-  },
-  {
-    "name": "Joy Stick | Plum Royale | Vape Cartridge | 1g",
-    "brand": "Joy Stick",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_cdbb0c9a-9729-47d7-8a7b-852486905736.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$25.00",
-    "was": "$50.00",
-    "deal": "50% off",
-    "thc": "87.21%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/joy-stick/joy-stick-plum-royale-vape-cartridge-1g"
-  },
-  {
-    "name": "Pete's Farmstand | Dosilato | Pre Roll | 1g",
-    "brand": "Pete's Farmstand",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_7d2c69bf-5f60-43bc-a7e0-154ca2da2801.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$8.40",
-    "was": "$14.00",
-    "deal": "40% off",
-    "thc": "22.30%",
-    "strain": "Indica",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/petes-farmstand/petes-farmstand-dosilato-pre-roll-1g"
-  },
-  {
-    "name": "Beboe | (NCD) Inspired | Disposable | .5g",
-    "brand": "Beboe",
-    "img": "https://dispense-images.imgix.net/60fae02f1f03d5df29a9dc33cc6f2839.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$24.00",
-    "was": "$40.00",
-    "deal": "40% off",
-    "thc": "69.14%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/beboe/beboe-ncd-inspired-disposable-5g"
-  },
-  {
-    "name": "Valhalla | Orange | Soft Lozenges | 10pk | 100mg",
-    "brand": "Valhalla",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_b6c716ac-e50f-47ae-a607-e18dfd54e40c.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$12.00",
-    "was": "$24.00",
-    "deal": "50% off",
-    "thc": "9.77%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/valhalla/valhalla-orange-soft-lozenges-10pk-100mg"
-  },
-  {
-    "name": "Green Lightning | Chimax | Pre Roll | 1g",
-    "brand": "Green Lightning",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_2409a861-f613-42c6-addd-91bb6cdd6653.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$7.50",
-    "was": "$15.00",
-    "deal": "50% off",
-    "thc": "22.74%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/green-lightning/green-lightning-chimax-pre-roll-1g"
-  },
-  {
-    "name": "Craft Kings | Indica Blend | Pre Roll | 1g",
-    "brand": "Craft Kings",
-    "img": "https://dispense-images.imgix.net/a91c22e3ed268030c4752fbda1f3ddac.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$7.50",
-    "was": "$15.00",
-    "deal": "50% off",
-    "thc": "20.52%",
-    "strain": "Indica",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/craft-kings/craft-kings-indica-blend-pre-roll-1g"
-  },
-  {
-    "name": "Pete's Farmstand | Summer Splash | Pre Roll | 1g",
-    "brand": "Pete's Farmstand",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_8f92cb34-6219-46cb-806b-8e5eed258de1.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$8.40",
-    "was": "$14.00",
-    "deal": "40% off",
-    "thc": "17.98%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/petes-farmstand/petes-farmstand-summer-splash-pre-roll-1g"
-  },
-  {
-    "name": "Craft Kings | Sativa Blend | Pre Roll | 1g",
-    "brand": "Craft Kings",
-    "img": "https://dispense-images.imgix.net/04eba4aa8271c5f468d01fe3a308c81e.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$7.50",
-    "was": "$15.00",
-    "deal": "50% off",
-    "thc": "20.59%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/craft-kings/craft-kings-sativa-blend-pre-roll-1g"
-  },
-  {
-    "name": "Pete's Farmstand | Lemon Headz | Pre Roll | 1g",
-    "brand": "Pete's Farmstand",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_8f92cb34-6219-46cb-806b-8e5eed258de1.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$8.40",
-    "was": "$14.00",
-    "deal": "40% off",
-    "thc": "19.16%",
-    "strain": "Sativa Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/petes-farmstand/petes-farmstand-lemon-headz-pre-roll-1g"
-  },
-  {
-    "name": "Sunday | The Soap | Pre-Roll | 1g",
-    "brand": "Sunday",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_1eb72e60-12fa-4e96-8c41-ae6e01e31485.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$8.40",
-    "was": "$14.00",
-    "deal": "40% off",
-    "thc": "22.37%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/sunday/sunday-the-soap-pre-roll-1g"
-  },
-  {
-    "name": "Garden Greens | Strawberry Zkillato | Big Buds | 3.5g",
-    "brand": "Garden Greens",
-    "img": "https://dispense-images.imgix.net/041444e70b831110_d0ed2982-995c-4605-83ef-71f90dff5fc8.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$36.00",
-    "was": "$60.00",
-    "deal": "40% off",
-    "thc": "22.13%",
-    "strain": "Indica",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/garden-greens/garden-greens-strawberry-zkillato-big-buds-35g"
-  },
-  {
-    "name": "Garden Greens | Permanent Peach x Zuava | Big Buds | 3.5g",
-    "brand": "Garden Greens",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_e2f04b33-7da7-407a-837d-b1b6ae36f6d4.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$36.00",
-    "was": "$60.00",
-    "deal": "40% off",
-    "thc": "20.06%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/garden-greens/garden-greens-permanent-peach-x-zuava-big-buds-35g"
-  },
-  {
-    "name": "Green Lightning | Mac 1 | Flower | 3.5g",
-    "brand": "Green Lightning",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_cf83f48f-8edb-411d-8ff6-348d11396455.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$33.00",
-    "was": "$55.00",
-    "deal": "40% off",
-    "thc": "24.88%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/green-lightning/green-lightning-mac-1-flower-35g"
-  },
-  {
-    "name": "Kind Tree | Permanent Chimera | Reserve Flower | 3.5g",
-    "brand": "Kind Tree",
-    "img": "https://dispense-images.imgix.net/41c7ea6063cb7a726211b856d803a872.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$36.00",
-    "was": "$60.00",
-    "deal": "40% off",
-    "thc": "28.02%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/kind-tree/kind-tree-permanent-chimera-reserve-flower-35g"
-  },
-  {
-    "name": "Craft Kings | Kings Kush | Whole Flower | 14g",
-    "brand": "Craft Kings",
-    "img": "https://dispense-images.imgix.net/1cdedf793e5bc7230717a3b5520d35c5.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$108.00",
-    "was": "$180.00",
-    "deal": "40% off",
-    "thc": "24.89%",
-    "strain": "Indica",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/craft-kings/craft-kings-kings-kush-whole-flower-14g"
-  },
-  {
-    "name": "Clade9 | LA Piff | Whole Flower | 1g",
-    "brand": "Clade9",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_378c5671-7e3d-40bc-b064-ff381b5fb5e4.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$10.00",
-    "was": "$20.00",
-    "deal": "50% off",
-    "thc": "29.33%",
-    "strain": "Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/clade9/clade9-la-piff-whole-flower-1g"
+    "url": "https://jerseymeds.com/shop/camino/camino-freshly-squeezed-recover-2-1-cbg-thc-20pk-100mg"
   }
 ]

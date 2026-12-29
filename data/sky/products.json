@@ -351,17 +351,30 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/brute-s-roots-wild-cherry-i-h-disposable-vape-1g"
   },
   {
-    "name": "Cheeba Chews | Orange Bliss 4:4:1 (THC:CBG:THCV) Taffy | 10 Pack (100mg)",
-    "brand": "Cheeba Chews®",
-    "img": "https://images.dutchie.com/d9644cbd2c36fa9b7c606c91e7fb8d34?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$11.00",
-    "was": "$22.00",
+    "name": "Edie Parker | GN Strawberry Banana (I) Distillate Cart | 1g",
+    "brand": "Edie Parker",
+    "img": "https://images.dutchie.com/0b12435b0921d47887ec7563c87cc35f?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$30.00",
+    "was": "$60.00",
     "deal": "50% off",
-    "thc": null,
-    "strain": null,
+    "thc": "84.35%",
+    "strain": "Indica",
     "category": "Specials",
-    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fcheeba-chews-orange-bliss-4-4-1-thc-cbg-thcv-taffy-10-pack-100mg",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/cheeba-chews-orange-bliss-4-4-1-thc-cbg-thcv-taffy-10-pack-100mg"
+    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fedie-parker-gn-strawberry-banana-i-distillate-cart-1g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/edie-parker-gn-strawberry-banana-i-distillate-cart-1g"
+  },
+  {
+    "name": "Edie Parker | GN Waterbed (I) Distillate Cart | 1g",
+    "brand": "Edie Parker",
+    "img": "https://images.dutchie.com/0b12435b0921d47887ec7563c87cc35f?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$30.00",
+    "was": "$60.00",
+    "deal": "50% off",
+    "thc": "84.07%",
+    "strain": "Indica",
+    "category": "Specials",
+    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fedie-parker-gn-waterbed-i-distillate-cart-1g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/edie-parker-gn-waterbed-i-distillate-cart-1g"
   },
   {
     "name": "Grown Rogue | Jungle Juice #4 (H) Reserve Pre Roll | 1g",
@@ -635,18 +648,5 @@
     "category": "Specials",
     "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fold-pal-bubba-kush-i-h-pre-rolls-2-pack-1g",
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/old-pal-bubba-kush-i-h-pre-rolls-2-pack-1g"
-  },
-  {
-    "name": "Old Pal | Bubba Kush (I-H) Ready to Roll Pre Ground Flower | 14g",
-    "brand": "Old Pal",
-    "img": "https://images.dutchie.com/925b2a4a9645daf86c3063874ef2e19f?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$48.10",
-    "was": "$74.00",
-    "deal": "35% off",
-    "thc": "28.17%",
-    "strain": "Indica-Hybrid",
-    "category": "Specials",
-    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fold-pal-bubba-kush-i-h-ready-to-roll-pre-ground-flower-14g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/old-pal-bubba-kush-i-h-ready-to-roll-pre-ground-flower-14g"
   }
 ]
