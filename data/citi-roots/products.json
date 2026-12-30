@@ -1,5 +1,16 @@
 [
   {
+    "name": "Fernway | Mochi (Live) | 1g AIO",
+    "brand": "Fernway",
+    "img": "https://images.dutchie.com/4c4221902dd158393001f30dd47e1dc1?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=104&w=104",
+    "price": "$42.00",
+    "thc": "76.1%",
+    "strain": "Sativa",
+    "category": "New Arrivals",
+    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Ffernway-mochi-live-1g-aio",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/fernway-mochi-live-1g-aio"
+  },
+  {
     "name": "Noble Valley | JOMO #19 | 7g",
     "brand": "Noble Valley Harvest Company",
     "img": "https://images.dutchie.com/a98956ae7372c2bad5a3bbed68b229e7?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=104&w=104",
@@ -42,6 +53,28 @@
     "category": "Staff Picks",
     "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Flost-farm-strawberry-lemonade-x-hazy-cookies-live-resin-10pk-100mg",
     "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/lost-farm-strawberry-lemonade-x-hazy-cookies-live-resin-10pk-100mg"
+  },
+  {
+    "name": "Made | Gelonade | 3.5g",
+    "brand": "MADE",
+    "img": "https://images.dutchie.com/013626ecd623ce5d128dd3fb48b8caf9?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$33.00",
+    "thc": "25.72%",
+    "strain": "Sativa",
+    "category": "Staff Picks",
+    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fmade-gelonade-3-5g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/made-gelonade-3-5g"
+  },
+  {
+    "name": "Turtle Pie | X Rose | 3.5g",
+    "brand": "Turtle Pie Co.",
+    "img": "https://images.dutchie.com/87e665d43f336231d3ebae7d9c2f3a6e?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$33.00",
+    "thc": "27.69%",
+    "strain": "Hybrid",
+    "category": "Staff Picks",
+    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fturtle-pie-x-rose-3-5g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/turtle-pie-x-rose-3-5g"
   },
   {
     "name": "HIGH ROLLER CLUB | ESPRESSO MARTINI | 5mg",

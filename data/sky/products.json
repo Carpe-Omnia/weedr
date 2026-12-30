@@ -455,19 +455,6 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/hugh-douglas-citrus-jawn-s-flower-3-5g"
   },
   {
-    "name": "Hugh Douglas | First Round Pick (I) Flower | 3.5g",
-    "brand": "Hugh Douglas",
-    "img": "https://images.dutchie.com/9766a340e88631792ed27915b45ef308?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$39.00",
-    "was": "$60.00",
-    "deal": "35% off",
-    "thc": "35.31%",
-    "strain": "Indica",
-    "category": "Specials",
-    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fhugh-douglas-first-round-pick-i-flower-3-5g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/hugh-douglas-first-round-pick-i-flower-3-5g"
-  },
-  {
     "name": "Hugh Douglas | Georgia Peach (I) Gummies | 10 Pack (100mg)",
     "brand": "Hugh Douglas",
     "img": "https://images.dutchie.com/c5773633ab6a943183f30cfc03a07b1e?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -505,19 +492,6 @@
     "category": "Specials",
     "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fhugh-douglas-purple-pressure-h-flower-3-5g",
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/hugh-douglas-purple-pressure-h-flower-3-5g"
-  },
-  {
-    "name": "Lobo | Blue Dream (S-H) Hashish | 1g",
-    "brand": "Lobo",
-    "img": "https://images.dutchie.com/6913860686d5082cbd71249904d1474b?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$22.50",
-    "was": "$45.00",
-    "deal": "50% off",
-    "thc": "31.35%",
-    "strain": "Sativa-Hybrid",
-    "category": "Specials",
-    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Flobo-blue-dream-s-h-hashish-1g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/lobo-blue-dream-s-h-hashish-1g"
   },
   {
     "name": "M80 | Vice City (H) Infused Pre Roll | 1g",
@@ -648,5 +622,31 @@
     "category": "Specials",
     "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fold-pal-bubba-kush-i-h-pre-rolls-2-pack-1g",
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/old-pal-bubba-kush-i-h-pre-rolls-2-pack-1g"
+  },
+  {
+    "name": "Old Pal | Bubba Kush (I-H) Ready to Roll Pre Ground Flower | 14g",
+    "brand": "Old Pal",
+    "img": "https://images.dutchie.com/925b2a4a9645daf86c3063874ef2e19f?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$48.10",
+    "was": "$74.00",
+    "deal": "35% off",
+    "thc": "28.17%",
+    "strain": "Indica-Hybrid",
+    "category": "Specials",
+    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fold-pal-bubba-kush-i-h-ready-to-roll-pre-ground-flower-14g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/old-pal-bubba-kush-i-h-ready-to-roll-pre-ground-flower-14g"
+  },
+  {
+    "name": "Old Pal | Bubba Kush (I-H) Ready to Roll Pre Ground Flower | 7g",
+    "brand": "Old Pal",
+    "img": "https://images.dutchie.com/925b2a4a9645daf86c3063874ef2e19f?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$28.60",
+    "was": "$44.00",
+    "deal": "35% off",
+    "thc": "28.17%",
+    "strain": "Indica-Hybrid",
+    "category": "Specials",
+    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fold-pal-bubba-kush-i-h-ready-to-roll-pre-ground-flower-7g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/old-pal-bubba-kush-i-h-ready-to-roll-pre-ground-flower-7g"
   }
 ]
