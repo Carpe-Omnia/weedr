@@ -1068,18 +1068,6 @@
     "url": "https://jerseymeds.com/shop/camino/camino-sours-orchard-peach-balance-1-1-gummies-20-pk-100mg"
   },
   {
-    "name": "DIME | Guavalicious | Disposable | 2g",
-    "brand": "DIME",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_e70d62b1-a4a3-4b7d-a4a8-ca0bc7350b16.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$50.00",
-    "was": "$100.00",
-    "deal": "50% off",
-    "thc": "85.02%",
-    "strain": "Sativa",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/dime/dime-guavalicious-disposable-2g"
-  },
-  {
     "name": "Avexia Klik | Moon Boots | RSO | 1g",
     "brand": "Avexia",
     "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_1996839d-39f1-4ded-abc9-585626086c75.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
@@ -1248,24 +1236,12 @@
     "url": "https://jerseymeds.com/shop/rove/magic-melon-live-resin-diamond-ready-to-use-1g"
   },
   {
-    "name": "Dogwalkers | GMO Big Dogs | Infused (Sit) Pre-Rolls | 1g",
-    "brand": "Dogwalker",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_7e93335f-29d6-4969-9907-ee24fd8daf2c.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$15.00",
-    "was": "$30.00",
-    "deal": "50% off",
-    "thc": "42.52%",
-    "strain": "Indica Hybrid",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/dogwalker/dogwalkers-gmo-big-dogs-infused-sit-pre-rolls-1g"
-  },
-  {
     "name": "OGeez | Peg's Summer Pink Lemonade RSO | Edibles | 100mg",
     "brand": "OGeez",
     "img": "https://dispense-images.imgix.net/cab191eae737f02f_1784223627865-635846537-PegsSativaRSO_product_1400x1400.png?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$16.00",
-    "was": "$32.00",
-    "deal": "50% off",
+    "price": "$32.00",
+    "was": null,
+    "deal": null,
     "thc": "10.87%",
     "strain": "Sativa",
     "category": "Best Deals",
@@ -1428,18 +1404,6 @@
     "url": "https://jerseymeds.com/shop/dogwalker/dogwalkers-cheddar-cheeze-sit-pre-roll-1pk-1g"
   },
   {
-    "name": "Select | GDP | Briq | 2g",
-    "brand": "Select",
-    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_caddb5eb-1c9c-4a1f-bbfa-c8991bf63d9b.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$47.50",
-    "was": "$95.00",
-    "deal": "50% off",
-    "thc": "87.46%",
-    "strain": "Indica",
-    "category": "Best Deals",
-    "url": "https://jerseymeds.com/shop/select/select-gdp-briq-2g"
-  },
-  {
     "name": "Grow Sciences | Puddles | Flower | 3.5g",
     "brand": "Grow Sciences",
     "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_fd3572ee-3220-4e92-91c7-32549dc6295f.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
@@ -1488,6 +1452,18 @@
     "url": "https://jerseymeds.com/shop/savvy/savvy-guap-jungle-juice-edibles-1pk-50mg"
   },
   {
+    "name": "FIND | Baby Yoda | Mixed Buds | 3.5g",
+    "brand": "FIND",
+    "img": "https://dispense-images.imgix.net/2a9d9b17a699cefd_1e43a152-f84f-4022-a2c6-0c66c86e9e70_729df450-39fd-4f24-a6a9-7d1c278b7f10_null_30-11-24-17-37-06?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$20.00",
+    "was": "$40.00",
+    "deal": "50% off",
+    "thc": "25.71%",
+    "strain": "Indica",
+    "category": "Best Deals",
+    "url": "https://jerseymeds.com/shop/find/find-baby-yoda-mixed-buds-35g"
+  },
+  {
     "name": "Elyon | Sativa Diva | Pre-Roll | 1.25g",
     "brand": "Elyon",
     "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_45fe4343-e5a0-4feb-8f4f-fbc3f5b8f829.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
@@ -1498,6 +1474,18 @@
     "strain": "Sativa Hybrid",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/elyon/elyon-sativa-diva-pre-roll-125g-1"
+  },
+  {
+    "name": "Strike | Rainbow Belts | Vape Cart | 1g",
+    "brand": "Strike",
+    "img": "https://dispense-images.imgix.net/2c0db436f9815b7c_6b41d505-729e-4c99-98dd-ec8d1b89b5d2.jpg?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
+    "price": "$27.50",
+    "was": "$55.00",
+    "deal": "50% off",
+    "thc": "90.80%",
+    "strain": "Indica",
+    "category": "Best Deals",
+    "url": "https://jerseymeds.com/shop/strike/strike-rainbow-belts-vape-cart-1g"
   },
   {
     "name": "Select | Briq Live Resin | Rainbow Zelato | Disposable | 1g",
@@ -1542,7 +1530,7 @@
     "price": "$25.00",
     "was": "$50.00",
     "deal": "50% off",
-    "thc": "87.21%",
+    "thc": "86.71%",
     "strain": "Hybrid",
     "category": "Best Deals",
     "url": "https://jerseymeds.com/shop/joy-stick/joy-stick-plum-royale-vape-cartridge-1g"

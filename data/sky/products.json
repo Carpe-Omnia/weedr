@@ -390,19 +390,6 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/edie-parker-gn-waterbed-i-distillate-cart-1g"
   },
   {
-    "name": "Hillview Farms | Cadillac Rainbow (H) Premium Flower | 3.5g",
-    "brand": "Hillview Farms",
-    "img": "https://images.dutchie.com/ffb577221252de855b37c9c834e0a6dd?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$25.00",
-    "was": "$50.00",
-    "deal": "50% off",
-    "thc": "25.93%",
-    "strain": "Hybrid",
-    "category": "Specials",
-    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fhillview-farms-cadillac-rainbow-h-premium-flower-3-5g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/hillview-farms-cadillac-rainbow-h-premium-flower-3-5g"
-  },
-  {
     "name": "Hillview Farms | GMO Rootbeer (I-H) Premium Pre Rolls | 2 Pack (1g)",
     "brand": "Hillview Farms",
     "img": "https://images.dutchie.com/25a8a72c51ab76d947ed593b425fe00e?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -414,19 +401,6 @@
     "category": "Specials",
     "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fhillview-farms-gmo-rootbeer-i-h-premium-pre-rolls-2-pack-1g",
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/hillview-farms-gmo-rootbeer-i-h-premium-pre-rolls-2-pack-1g"
-  },
-  {
-    "name": "Holiday | Airplane Mode (H) Disposable Vape | 1g",
-    "brand": "HOLIDAY",
-    "img": "https://images.dutchie.com/770b4a4617019bd4bc9a0a4628bb08d4?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$20.00",
-    "was": "$40.00",
-    "deal": "50% off",
-    "thc": "62.17%",
-    "strain": "Hybrid",
-    "category": "Specials",
-    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fholiday-airplane-mode-h-disposable-vape-1g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/holiday-airplane-mode-h-disposable-vape-1g"
   },
   {
     "name": "Holiday | Nightcap (I) Disposable Vape | 1g",
@@ -648,5 +622,31 @@
     "category": "Specials",
     "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fold-pal-garlic-cookies-h-pre-rolls-2-pack-1g",
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/old-pal-garlic-cookies-h-pre-rolls-2-pack-1g"
+  },
+  {
+    "name": "Old Pal | Garlic Cookies (H) Ready to Roll Pre Ground Flower | 14g",
+    "brand": "Old Pal",
+    "img": "https://images.dutchie.com/056713c9fe58fc57ba2ab377a59b395a?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$48.10",
+    "was": "$74.00",
+    "deal": "35% off",
+    "thc": "24.7%",
+    "strain": "Hybrid",
+    "category": "Specials",
+    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fold-pal-garlic-cookies-h-ready-to-roll-pre-ground-flower-14g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/old-pal-garlic-cookies-h-ready-to-roll-pre-ground-flower-14g"
+  },
+  {
+    "name": "Old Pal | Garlic Cookies (H) Ready to Roll Pre Ground Flower | 7g",
+    "brand": "Old Pal",
+    "img": "https://images.dutchie.com/925b2a4a9645daf86c3063874ef2e19f?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$28.60",
+    "was": "$44.00",
+    "deal": "35% off",
+    "thc": "24.7%",
+    "strain": "Hybrid",
+    "category": "Specials",
+    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fold-pal-garlic-cookies-h-ready-to-roll-pre-ground-flower-7g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/old-pal-garlic-cookies-h-ready-to-roll-pre-ground-flower-7g"
   }
 ]

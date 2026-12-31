@@ -220,6 +220,17 @@
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/pantheon-vader-og-14g"
   },
   {
+    "name": "Garden Greens | 24K Diamond | 1g | Infused Pre-Roll",
+    "brand": "Garden Greens",
+    "img": "https://images.dutchie.com/6d13a5a49d93c610932898bdf6c44cf2?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$16.00",
+    "thc": "41.24%",
+    "strain": "Sativa-Hybrid",
+    "category": "Specials",
+    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/garden-greens-24k-diamond-1g-infused-pre-roll",
+    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/garden-greens-24k-diamond-1g-infused-pre-roll"
+  },
+  {
     "name": "Pantheon | Purple Porcelain | 3pk | 1g Pre Rolls",
     "brand": "Pantheon",
     "img": "https://images.dutchie.com/48042a464b7d13e3a41b9d3fb992f929?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -264,6 +275,17 @@
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/canna-10x-brilliant-specimen-1g-infused-pre-roll"
   },
   {
+    "name": "Garden Greens | Kaizen | 5pk x 0.5g | Pre-Rolls",
+    "brand": "Garden Greens",
+    "img": "https://images.dutchie.com/5af45e898e63b744e0aab4bd1bbd3df5?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$45.00",
+    "thc": "22.16%",
+    "strain": "Sativa-Hybrid",
+    "category": "Specials",
+    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/garden-greens-kaizen-5pk-x-0-5g-pre-rolls",
+    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/garden-greens-kaizen-5pk-x-0-5g-pre-rolls"
+  },
+  {
     "name": "Garden Greens | Blueberry Crumb | 5 x 0.5g | Pre-Rolls",
     "brand": "Garden Greens",
     "img": "https://images.dutchie.com/673364ff79ff748197d6f6d7751a82d1?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -273,28 +295,6 @@
     "category": "Specials",
     "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/garden-greens-blueberry-crumb-5-x-0-5g-pre-rolls",
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/garden-greens-blueberry-crumb-5-x-0-5g-pre-rolls"
-  },
-  {
-    "name": "Old Pal | Melon Haze | 14 x 0.5g | Pre-Rolls",
-    "brand": "Old Pal",
-    "img": "https://images.dutchie.com/9778b8c02900eceadda549d6c633f389?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$55.00",
-    "thc": "29.2%",
-    "strain": "Sativa",
-    "category": "Specials",
-    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/old-pal-melon-haze-14-x-0-5g-pre-rolls",
-    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/old-pal-melon-haze-14-x-0-5g-pre-rolls"
-  },
-  {
-    "name": "Garden Greens | Rainbow Guava | 2 x .5g | Pre-Rolls",
-    "brand": "Garden Greens",
-    "img": "https://images.dutchie.com/2465869137eb94e0dfd91bee99d462bd?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$18.00",
-    "thc": "31.69%",
-    "strain": "Sativa",
-    "category": "Specials",
-    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/garden-greens-rainbow-guava-2-x-5g-pre-rolls",
-    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/garden-greens-rainbow-guava-2-x-5g-pre-rolls"
   },
   {
     "name": "WYLD | Elderberry | 2:1 THC:CBN | 10mg x 10pk | 100mg",
