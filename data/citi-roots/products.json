@@ -11,17 +11,6 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/fernway-mochi-live-1g-aio"
   },
   {
-    "name": "Noble Valley | JOMO #19 | 7g",
-    "brand": "Noble Valley Harvest Company",
-    "img": "https://images.dutchie.com/a98956ae7372c2bad5a3bbed68b229e7?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=104&w=104",
-    "price": "$48.00",
-    "thc": "27.45%",
-    "strain": "Hybrid",
-    "category": "New Arrivals",
-    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fnoble-valley-jomo-19-7g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/noble-valley-jomo-19-7g"
-  },
-  {
     "name": "Gillie's Galaxy | Joint Custody | 3.5g",
     "brand": "Harvest Moon Farms",
     "img": "https://images.dutchie.com/dd2f6b237bc3ea3069db9666d1f35362?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -33,17 +22,6 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/gillie-s-galaxy-joint-custody-3-5g"
   },
   {
-    "name": "Lost Farm | Strawberry Lemonade x Hazy Cookies | Live Resin | 10pk | 100mg",
-    "brand": "Lost Farm",
-    "img": "https://dutchie-images.s3.amazonaws.com/6434db01af20b7bebe8246fb7075f2a3?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$18.00",
-    "thc": "9.36%",
-    "strain": "Sativa",
-    "category": "Staff Picks",
-    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Flost-farm-strawberry-lemonade-x-hazy-cookies-live-resin-10pk-100mg",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/lost-farm-strawberry-lemonade-x-hazy-cookies-live-resin-10pk-100mg"
-  },
-  {
     "name": "Cookies Small Batch | Blackberry Caviar | 3.5g",
     "brand": "Cookies Small Batch",
     "img": "https://images.dutchie.com/fdb3453d22fcf9990dc0d6491df85e25?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -53,6 +31,17 @@
     "category": "Staff Picks",
     "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fcookies-small-batch-blackberry-caviar-3-5g",
     "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/cookies-small-batch-blackberry-caviar-3-5g"
+  },
+  {
+    "name": "Lost Farm | Strawberry Lemonade x Hazy Cookies | Live Resin | 10pk | 100mg",
+    "brand": "Lost Farm",
+    "img": "https://dutchie-images.s3.amazonaws.com/6434db01af20b7bebe8246fb7075f2a3?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$18.00",
+    "thc": "9.36%",
+    "strain": "Sativa",
+    "category": "Staff Picks",
+    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Flost-farm-strawberry-lemonade-x-hazy-cookies-live-resin-10pk-100mg",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/lost-farm-strawberry-lemonade-x-hazy-cookies-live-resin-10pk-100mg"
   },
   {
     "name": "Lost Farm | Juicy Peach  x GSC Sherbet | Live Resin | 10pk | 100mg",
