@@ -22,17 +22,6 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/gillie-s-galaxy-joint-custody-3-5g"
   },
   {
-    "name": "Cookies Small Batch | Blackberry Caviar | 3.5g",
-    "brand": "Cookies Small Batch",
-    "img": "https://images.dutchie.com/fdb3453d22fcf9990dc0d6491df85e25?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$33.00",
-    "thc": "26.55%",
-    "strain": "Indica",
-    "category": "Staff Picks",
-    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fcookies-small-batch-blackberry-caviar-3-5g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/cookies-small-batch-blackberry-caviar-3-5g"
-  },
-  {
     "name": "Lost Farm | Strawberry Lemonade x Hazy Cookies | Live Resin | 10pk | 100mg",
     "brand": "Lost Farm",
     "img": "https://dutchie-images.s3.amazonaws.com/6434db01af20b7bebe8246fb7075f2a3?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -44,6 +33,17 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/lost-farm-strawberry-lemonade-x-hazy-cookies-live-resin-10pk-100mg"
   },
   {
+    "name": "Cookies Small Batch | Blackberry Caviar | 3.5g",
+    "brand": "Cookies Small Batch",
+    "img": "https://images.dutchie.com/fdb3453d22fcf9990dc0d6491df85e25?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$33.00",
+    "thc": "26.55%",
+    "strain": "Indica",
+    "category": "Staff Picks",
+    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fcookies-small-batch-blackberry-caviar-3-5g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/cookies-small-batch-blackberry-caviar-3-5g"
+  },
+  {
     "name": "Lost Farm | Juicy Peach  x GSC Sherbet | Live Resin | 10pk | 100mg",
     "brand": "Lost Farm",
     "img": "https://images.dutchie.com/7ca908b9698171672e100e6e171d2705?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -53,6 +53,17 @@
     "category": "Staff Picks",
     "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Flost-farm-juicy-peach-x-gsc-sherbet-live-resin-10pk-100mg",
     "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/lost-farm-juicy-peach-x-gsc-sherbet-live-resin-10pk-100mg"
+  },
+  {
+    "name": "HIGH ROLLER CLUB | ESPRESSO MARTINI | 5mg",
+    "brand": "The High Roller Club",
+    "img": "https://images.dutchie.com/aea1efb83b81595a2593b5593c2a5164?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$4.56",
+    "thc": "5 mg",
+    "strain": null,
+    "category": "Staff Picks",
+    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fhigh-roller-club-espresso-martini-5mg",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/high-roller-club-espresso-martini-5mg"
   },
   {
     "name": "Turtle Pie | X Rose | 3.5g",
@@ -75,17 +86,6 @@
     "category": "Staff Picks",
     "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fmade-gelonade-3-5g",
     "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/made-gelonade-3-5g"
-  },
-  {
-    "name": "HIGH ROLLER CLUB | ESPRESSO MARTINI | 5mg",
-    "brand": "The High Roller Club",
-    "img": "https://images.dutchie.com/aea1efb83b81595a2593b5593c2a5164?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$4.56",
-    "thc": "5 mg",
-    "strain": null,
-    "category": "Staff Picks",
-    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fhigh-roller-club-espresso-martini-5mg",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/high-roller-club-espresso-martini-5mg"
   },
   {
     "name": "Harvest Moon Farms | Purple Elephant",
